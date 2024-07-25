@@ -87,7 +87,7 @@ const RegisterForm: React.FC = () => {
     };
 
     setLoading(true);
-    axios.post('http://127.0.0.1:8000/api/register-via-school/', postData)
+    axios.post('https://purpose-hy6u.onrender.com/api/register-via-school/', postData)
       .then(response => {
         console.log('Response:', response.data);
         setSnackbar({ message: "Registration successful", type: "success" });
