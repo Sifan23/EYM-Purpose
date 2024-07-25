@@ -103,6 +103,7 @@ const RegisterForm: React.FC = () => {
           passwordConfirmation: "",
         });
         setErrors({});
+        window.location.href = "https://purpose-frontend.onrender.com/login"
       })
       .catch(error => {
         console.error('Error:', error);

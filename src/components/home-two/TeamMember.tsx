@@ -26,17 +26,17 @@ const MeetTheTeam: React.FC = () => (
     <h1 className="text-4xl font-bold text-gray-800 text-center mb-10">MEET THE TEAM</h1>
     <div className="flex flex-wrap justify-center">
       <TeamMember
-        image="https://via.placeholder.com/150"
+        image="/assets/img/landing/angeles.png"
         name="Angeles Echols-Brown"
         title="Co-Founder"
       />
       <TeamMember
-        image="https://via.placeholder.com/150"
+        image="/assets/img/landing/todd.png"
         name="Todd Chisom"
         title="Co-Founder"
       />
       <TeamMember
-        image="https://via.placeholder.com/150"
+        image="/assets/img/landing/samual.png"
         name="Samuel Molla Kassa"
         title="Co-Founder"
       />

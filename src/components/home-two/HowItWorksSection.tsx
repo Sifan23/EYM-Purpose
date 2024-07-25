@@ -24,17 +24,17 @@ const HowItWorks: React.FC = () => (
     <h1 className="text-4xl font-bold text-gray-800 mb-10">HOW IT WORKS</h1>
     <div className="flex flex-wrap justify-center">
       <InfoCard
-        image="https://via.placeholder.com/300"
+        image="/assets/img/landing/students.png"
         title="Students"
         description="Explore your strengths and interests with personalized assessments. Access tailored tutorials and resources to help you achieve your academic and career goals."
       />
       <InfoCard
-        image="https://via.placeholder.com/300"
+        image="/assets/img/landing/parents.png"
         title="Parents"
         description="Support your child’s journey with insightful assessments and career hub tools. Stay informed and involved with resources designed to guide their academic and professional development."
       />
       <InfoCard
-        image="https://via.placeholder.com/300"
+        image="/assets/img/landing/student-teaching-survival-guide.png"
         title="Teachers"
         description="Utilize our comprehensive tools to guide students in discovering their career paths. Provide targeted support with access to detailed assessments and a wealth of educational resources."
       />

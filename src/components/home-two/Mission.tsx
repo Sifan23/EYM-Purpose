@@ -11,7 +11,7 @@ const Mission: React.FC = () => (
     </div>
     <div className="md:w-1/2 flex justify-center">
       <img
-        src="https://via.placeholder.com/500"
+        src="/assets/img/landing/Image by Photobank Kiev.png"
         alt="Mission Illustration"
         className="w-full h-auto rounded-xl shadow-lg"
       />

@@ -7,7 +7,7 @@ const CareerHubs = () => {
       <div className="w-full max-w-5xl flex flex-row">
         <div className="w-1/2">
           <img
-            src="https://images.unsplash.com/photo-1571286342703-6f8d181d8663"
+            src="/assets/img/landing/London Abstract.png"
             alt="Career Hubs"
             className="w-full h-full object-cover"
           />
