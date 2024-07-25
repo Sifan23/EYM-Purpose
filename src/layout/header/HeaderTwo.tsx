@@ -1,6 +1,5 @@
 import Link from "next/link";
 import React, { useContext } from "react";
-import Logo from "../../../public/assets/img/logo/logo.png";
 import Image from "next/image";
 import useScrollDirection from "@/hooks/sticky-header";
 import Menu from "./Menu";
@@ -31,7 +30,7 @@ const HeaderTwo = () => {
                   <div className="logo">
                     <Link href="/">
                       <Image
-                        src={Logo}
+                        src={'assets/img/logo/logo.png'}
                         style={{ width: "100%", height: "auto" }}
                         alt="logo"
                       />
