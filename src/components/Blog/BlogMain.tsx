@@ -1,124 +1,108 @@
-import React from "react";
-import Link from "next/link";
-import blog_data from "@/data/blog-data";
-import Image from "next/image";
-import BlogSidebar from "./BlogSidebar";
-import BreadcrumbTwo from "../common/BreadcrumbTwo/BreadcrumbTwo";
+'use client';
+import React, { useState } from 'react';
+import { CareerDetails, CareerPath, careersData } from './blog';
 
-const BlogMain = () => {
+
+
+
+const BlogMain: React.FC = () => {
+  const [selectedCareerPath, setSelectedCareerPath] = useState<string | null>(null);
+  const [selectedCareer, setSelectedCareer] = useState<string | null>(null);
+
+  const renderCareerDetails = (career: string, details: CareerDetails) => {
+    return (
+      <div className="p-4 bg-white rounded-lg shadow-lg">
+        <h2 className="text-2xl font-bold mb-2">{career}</h2>
+        <p className="mb-4">{details.Introduction}</p>
+        <h3 className="text-xl font-semibold mb-2">Career Paths</h3>
+        <ul>
+          {details["Career Paths"].map((path: CareerPath, index: number) => (
+            <li key={index} className="mb-2">
+              <button
+                onClick={() => setSelectedCareer(path.Title)}
+                className="text-blue-500 hover:underline"
+              >
+                {path.Title}
+              </button>
+              {selectedCareer === path.Title && (
+                <p className="text-gray-600">{path.Description}</p>
+              )}
+            </li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Essential Skills for Success</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {details["Essential Skills for Success"].map((skill: string, index: number) => (
+            <li key={index}>{skill}</li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Education and Training</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {details["Education and Training"].map((education: string, index: number) => (
+            <li key={index}>{education}</li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Financial Outlook and Locations</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {Object.entries(details["Financial Outlook and Locations"]).map(([key, value], index) => (
+            <li key={index}>
+              <strong>{key}:</strong> {Array.isArray(value) ? value.join(', ') : value}
+            </li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Industry Trends and Opportunities</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {details["Industry Trends and Opportunities"].map((trend: string, index: number) => (
+            <li key={index}>{trend}</li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Resources for Aspiring Professionals</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {details["Resources for Aspiring Professionals"].map((resource: string, index: number) => (
+            <li key={index}>{resource}</li>
+          ))}
+        </ul>
+        <h3 className="text-xl font-semibold mt-4 mb-2">Multimedia Content</h3>
+        <ul className="list-disc ml-5 mb-4">
+          {details["Multimedia Content"].map((content: string, index: number) => (
+            <li key={index}>{content}</li>
+          ))}
+        </ul>
+        <p className="text-gray-700 mt-4">{details.Conclusion}</p>
+      </div>
+    );
+  };
+
   return (
-    <>
-      <BreadcrumbTwo titleTwo="Blog Grid" subTitleTwo="Blog Grid" />
-      <section className="blog__area pt-120 pb-120">
-        <div className="container">
-          <div className="row">
-            <div className="col-xxl-8 col-xl-8 col-lg-8">
-              <div className="row">
-                {blog_data.slice(3, 9).map((item) => (
-                  <div
-                    key={item.id}
-                    className="col-xxl-6 col-xl-6 col-lg-6 col-md-6"
-                  >
-                    <div className="blog__wrapper">
-                      <div className="blog__item white-bg mb-30 transition-3 fix">
-                        <div className="blog__thumb w-img fix">
-                          <Link href={`/blog-details/${item.id}`}>
-                            <Image
-                              src={item.image}
-                              style={{ width: "100%", height: "auto" }}
-                              alt="image not found"
-                            />
-                          </Link>
-                        </div>
-                        <div className="blog__content">
-                          <div className="blog__tag">
-                            <Link
-                              href={`/blog-details/${item.id}`}
-                              className={
-                                item.blogWrapperClass
-                                  ? `${item.blogWrapperClass}`
-                                  : ""
-                              }
-                            >
-                              {item.blogTag}
-                            </Link>
-                          </div>
-                          <h3 className="blog__title">
-                            <Link href={`/blog-details/${item.id}`}>
-                              {item.title}
-                            </Link>
-                          </h3>
-
-                          <div className="blog__meta d-flex align-items-center justify-content-between">
-                            <div className="blog__author d-flex align-items-center">
-                              <div className="blog__author-thumb mr-10">
-                                <Image
-                                  src={item.authorImg}
-                                  style={{ width: "auto", height: "auto" }}
-                                  alt="image not found"
-                                />
-                              </div>
-                              <div className="blog__author-info">
-                                <h5>{item.author}</h5>
-                              </div>
-                            </div>
-                            <div className="blog__date d-flex align-items-center">
-                              <i className="fal fa-clock"></i>
-                              <span>{item.date}</span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="row">
-                <div className="col-xxl-12">
-                  <div
-                    className="basic-pagination wow fadeInUp mt-30"
-                    data-wow-delay=".2s"
-                  >
-                    <ul className="d-flex align-items-center">
-                      <li className="prev">
-                        <Link href="/blog" className="link-btn link-prev">
-                          Prev
-                          <i className="arrow_left"></i>
-                          <i className="arrow_left"></i>
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="#">
-                          <span>1</span>
-                        </Link>
-                      </li>
-                      <li className="active">
-                        <Link href="/blog">
-                          <span>2</span>
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="/blog">
-                          <span>3</span>
-                        </Link>
-                      </li>
-                      <li className="next">
-                        <Link href="/blog" className="link-btn">
-                          Next
-                          <i className="arrow_right"></i>
-                          <i className="arrow_right"></i>
-                        </Link>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <BlogSidebar />
+    <div className="min-h-screen bg-gray-100 p-8">
+      <h1 className="text-4xl font-bold mb-8 text-center">Career Exploration</h1>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {Object.entries(careersData).map(([careerPath, details], index) => (
+          <div
+            key={index}
+            className="p-4 bg-white rounded-lg shadow-lg cursor-pointer"
+            onClick={() => {
+              setSelectedCareerPath(careerPath);
+              setSelectedCareer(null);
+            }}
+          >
+            <h2 className="text-2xl font-bold mb-2">{careerPath}</h2>
+            <p className="text-gray-600">{details.Introduction}</p>
           </div>
+        ))}
+      </div>
+      {selectedCareerPath && (
+        <div className="mt-8">
+          <button
+            onClick={() => setSelectedCareerPath(null)}
+            className="text-blue-500 hover:underline mb-4"
+          >
+            &larr; Back to Career Paths
+          </button>
+          {renderCareerDetails(selectedCareerPath, careersData[selectedCareerPath])}
         </div>
-      </section>
-    </>
+      )}
+    </div>
   );
 };
 

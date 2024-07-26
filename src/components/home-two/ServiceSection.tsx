@@ -8,7 +8,7 @@ import ServicesIconThree from '@/svg/services-icon-tree';
 
 const ServiceSection = () => {
     return (
-        <section className="services__area pt-115 pb-40">
+        <section id="service-section" className="services__area pt-115 pb-40">
         <div className="container">
            <div className="row">
               <div className="col-xxl-6 offset-xxl-3 col-xl-6 offset-xl-3">

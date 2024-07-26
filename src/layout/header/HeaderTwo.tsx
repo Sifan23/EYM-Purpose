@@ -56,7 +56,7 @@ const HeaderTwo = () => {
                     }}>
                     <Link href="/sign-up" className="e-btn" 
                     style={{
-                      backgroundColor: "#FFA500",
+                      backgroundColor: "#E4A122",
                       borderRadius: "15px",
                       fontSize: "20px",
                       }}>

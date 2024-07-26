@@ -9,12 +9,13 @@ const Menu = () => {
       {menu_data?.length &&
         menu_data?.map((item) => (
           <li
+            id={`#${item.id_section}`}
             key={item.id}
             className={item.hasDropdown ? "menu-item-has-children mr-15" : ""}
           >
             <Link 
             style={{color: "#FFFFFF"}}
-            href={item.link}> {item.title} </Link>
+            href={item.id_section ? `#${item.id_section}` : item.link}> {item.title} </Link>
             {item.hasDropdown === true && (
               <ul className="submenu">
                 {item?.submenus?.length &&

@@ -9,7 +9,7 @@ interface InfoCardProps {
 
 // InfoCard component
 const InfoCard: React.FC<InfoCardProps> = ({ image, title, description }) => (
-  <div className="max-w-xs bg-white shadow-md rounded-lg overflow-hidden my-4 mx-2">
+  <div id="work-section" className="max-w-xs bg-white shadow-md rounded-lg overflow-hidden my-4 mx-2">
     <img className="w-full h-48 object-cover" src={image} alt={title} />
     <div className="p-4">
       <h3 className="text-lg font-semibold text-gray-800">{title}</h3>

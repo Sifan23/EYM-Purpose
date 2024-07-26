@@ -21,8 +21,8 @@ const HomeTwoMain = () => {
   return (
     <>
       <HeroSectionTwo />
-      <ServiceSection />
       <DiscoverSection />
+      <ServiceSection />
       <WhatWeOffer />
       <CareerHubs />
       <Tutorial />
