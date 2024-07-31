@@ -40,7 +40,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">10 Credits</span>
+                  <span className="ml-3">3 Tier</span>
                 </li>
                 <li className="flex">
                   <svg
@@ -58,7 +58,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">Generate video (2 credits)</span>
+                  <span className="ml-3">Career-Hub</span>
                 </li>
                 <li className="flex">
                   <svg
@@ -76,7 +76,25 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">Quizz (1 credit)</span>
+                  <span className="ml-3">Tutoring</span>
+                </li>
+                <li className="flex">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="flex-shrink-0 w-6 h-6 text-emerald-500"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span className="ml-3">Resourses</span>
                 </li>
               </ul>
             </div>
@@ -114,7 +132,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">30 credits</span>
+                  <span className="ml-3">3 Tier</span>
                 </li>
                 <li className="flex">
                   <svg
@@ -132,7 +150,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">Powered by GPT-4 (more accurate)</span>
+                  <span className="ml-3">Career-Hub</span>
                 </li>
                 <li className="flex">
                   <svg
@@ -150,7 +168,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">Generate video (2 credits)</span>
+                  <span className="ml-3">Tutoring</span>
                 </li>
                 <li className="flex">
                   <svg
@@ -168,25 +186,7 @@ const PricingPage: React.FC = () => {
                   >
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
-                  <span className="ml-3">Quizz (1 credit)</span>
-                </li>
-                <li className="flex">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="flex-shrink-0 w-6 h-6 text-emerald-500"
-                    aria-hidden="true"
-                  >
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span className="ml-3">Analytics on the quizz</span>
+                  <span className="ml-3">Resourses</span>
                 </li>
               </ul>
             </div>
