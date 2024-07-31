@@ -36,7 +36,7 @@ const HomeTwoMain = () => {
       <CounterSection />
       <TestimonialSection />
       <BlogSection /> */}
-      <CtaSectionTwo />
+      {/* <CtaSectionTwo /> */}
     </>
   );
 };

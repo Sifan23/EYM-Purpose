@@ -78,6 +78,11 @@ const menu_data: MenuItem[] = [
     title: "How it works",
     link: "/how-it-works",
     id_section: "work-section",
+  },
+  {
+    id: 7,
+    title: "Price Plan",
+    link: "/price-plan",
   }
 
 ];
