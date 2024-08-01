@@ -27,7 +27,7 @@ const Tutorial = () => {
         </div>
         <div className="lg:w-1/2 p-8">
           <img
-            src="/assets/img/landing/tutoring Session.png"
+            src="/assets/img/landing/Tutoring-session.png"
             alt="Interactive Learning"
             className="w-full h-full object-cover rounded-3xl shadow-lg"
           />

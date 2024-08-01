@@ -24,7 +24,7 @@ const HowItWorks: React.FC = () => (
     <h1 className="text-4xl font-bold text-gray-800 mb-10">HOW IT WORKS</h1>
     <div className="flex flex-wrap justify-center">
       <InfoCard
-        image="/assets/img/landing/students.png"
+        image="/assets/img/landing/Students.png"
         title="Students"
         description="Explore your strengths and interests with personalized assessments. Access tailored tutorials and resources to help you achieve your academic and career goals."
       />
