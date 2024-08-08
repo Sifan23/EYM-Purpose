@@ -18,15 +18,21 @@ import circleImgFour from '../../../public/assets/img/shape/hero/hero-1-circle-4
 
 const HeroSectionTwo = () => {
   return (
-    <section className="hero__area hero__height hero__height-2 d-flex align-items-center p-relative fix" style={{backgroundColor: "#5484F5"}}>
+    <section
+    style={{
+      backgroundImage: `url('/assets/img/landing/Heroimg.png')`,
+      backgroundSize: 'cover',
+      backgroundPosition: 'center',
+    }}
+    className="hero__area d-flex fix pt-12 h-screen">
       <div className="hero__shape">
-        <Image
+        {/* <Image
           className="hero-1-circle"
           src={circleImgOne}
           style={{ width: "auto", height: "auto" }}
           alt="image not found"
-        />
-        <Image
+        /> */}
+        {/* <Image
           className="hero-1-circle-2"
           src={circleImgTwo}
           style={{ width: "auto", height: "auto" }}
@@ -37,14 +43,19 @@ const HeroSectionTwo = () => {
           src={heroDotImg}
           style={{ width: "auto", height: "auto" }}
           alt="image not found"
-        />
+        /> */}
       </div>
       <div className="container">
         <div className="hero__content-wrapper mt-90">
           <div className="row align-items-center">
-            <div className="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+            <div className="col-xxl-10 col-xl-10 col-lg-10 col-md-10">
               <div className="hero__content hero__content-2 p-relative z-index-1">
-                <h3 className="hero__title hero__title-2" style={{color: "#FFFFFF"}}>
+                <h3 className="hero__title hero__title-2" 
+                style={{
+                  color: "#CC5400",
+                  fontSize: "100px",
+
+                }}>
                   Collaborative <br /> Career
                   <span className="yellow-shape" style={{color: "#FFA500"}}>
                     {" "}
@@ -57,8 +68,20 @@ const HeroSectionTwo = () => {
                   </span>
                   Education Guide
                 </h3>
-                <p style={{color: "#FFFFFF"}}>
-                  Guiding you to your ideal Career and Education Path through Personal Assessments, Career Hubs, and Tutorials</p>
+                <div style={{
+  backgroundColor: "#E9E8E8", // Grey background with 50% opacity
+  borderRadius: "30px", // Adjust the border radius as needed
+  padding: "5px", // Optional: Add some padding for better spacing
+  opacity: "0.8", // 80% opacity
+}}>
+  <p style={{
+    color: "#59637E",
+    fontSize: "20px",
+    fontWeight: "bold",
+  }}>
+    Guiding you to your ideal Career and Education Path through Personal Assessments, Career Hubs, and Tutorials
+</p>
+</div>
                 {/* <p>2 passes (with access to all classes) for $240</p> */}
 
                 {/* <div className="hero__search">
@@ -79,7 +102,7 @@ const HeroSectionTwo = () => {
                 </div> */}
               </div>
             </div>
-            <div className='col-xxl-6 col-xl-6 col-lg-6 col-md-6'>
+            {/* <div className='col-xxl-6 col-xl-6 col-lg-6 col-md-6'>
               <div className='hero__thumb d-flex p-relative'>
                 <div className='hero__thumb-shape'>
                   <Image
@@ -109,10 +132,10 @@ const HeroSectionTwo = () => {
                     style={{ width: '100%', height: 'auto' }}
                     alt='img not found'
                   />
-                  {/* <div className='hero__quote hero__quote-animation'>
+                  <div className='hero__quote hero__quote-animation'>
                     <span>Tomorrow is our</span>
                     <h4>“When I Grow Up” Spirit Day!</h4>
-                  </div> */}
+                  </div>
                 </div>
                 <div className='hero__thumb-sm mt-50 d-none d-lg-block'>
                   <Image
@@ -122,7 +145,18 @@ const HeroSectionTwo = () => {
                   />
                 </div>
               </div>
-            </div>
+            </div> */}
+            <div className="col-xxl-2 col-xl-2 col-lg-2 col-md-2">
+            <Link href="/sign-up" legacyBehavior>
+  <a className="
+    bg-[#CC5400]
+    text-white font-bold py-4 px-8 rounded-full text-xl inline-block text-center
+    w-48 h-48 flex items-center justify-center">
+    Get Started
+  </a>
+</Link>
+</div>
+
           </div>
         </div>
       </div>

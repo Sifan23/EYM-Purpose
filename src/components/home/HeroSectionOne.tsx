@@ -13,7 +13,13 @@ import HeroTwo from '../../../public/assets/img/hero/desk.jpg';
 
 const HeroSectionOne = () => {
   return (
-    <section className='hero__area hero__height d-flex align-items-center grey-bg-2 p-relative'>
+    <section
+    style={{
+      backgroundImage: `url('/assets/img/landing/Heroimg.png')`,
+      backgroundSize: 'cover',
+      backgroundPosition: 'center',
+    }}
+     className='d-flex align-items-center p-relative'>
       <div className='hero__shape'>
         <Image
           className='hero-1-circle'

@@ -16,13 +16,13 @@ const HeaderTwo = () => {
   ) as AppContextType;
   return (
     <>
-      <header style={{backgroundColor: "#5484F5"}}>
+      <header style={{backgroundColor: "#59637E"}}>
         <div
           id="header-sticky"
           className={`header__area header__transparent header__padding-2 ${
             scrollDirection === "down" ? "sticky" : ""
           }`}
-          style={{backgroundColor: "#5484F5"}}
+          style={{backgroundColor: "#59637E"}}
         >
           <div className="container">
             <div className="row align-items-center">
@@ -56,11 +56,11 @@ const HeaderTwo = () => {
                     }}>
                     <Link href="/sign-up" className="e-btn" 
                     style={{
-                      backgroundColor: "#E4A122",
+                      backgroundColor: "#CC5400",
                       borderRadius: "15px",
                       fontSize: "20px",
                       }}>
-                      Get Started
+                      Sign Up
                     </Link>
                   </div>
                   <div className="sidebar__menu d-xl-none">

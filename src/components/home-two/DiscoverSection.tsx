@@ -2,14 +2,16 @@ import React from 'react';
 
 const DiscoverSection: React.FC = () => {
   return (
-    <section className="flex items-center justify-between text-gray-700 bg-white p-10">
+    <section className="flex items-center justify-between text-white p-10 h-[70vh]"
+      style={{ backgroundColor: "#59637E" }}
+    >
       <img 
         src="/assets/img/discover/help.png" 
         alt="Signpost with Help, Support, Advice, Guidance" 
         className="w-1/2 rounded-lg"
       />
       <div className="w-1/2 pl-8">
-        <h2 className="text-3xl font-bold mb-4">
+        <h2 className="text-5xl font-bold mb-4">
           Discover your future with our expertly curated platform:
         </h2>
         <p className="text-xl mb-4">
