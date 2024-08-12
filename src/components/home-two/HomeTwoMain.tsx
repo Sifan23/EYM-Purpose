@@ -1,42 +1,62 @@
+"use client";
+
 import React from "react";
 import HeroSectionTwo from "./HeroSectionTwo";
 import ServiceSection from "./ServiceSection";
-import CourseSectionOne from "../common/Course/CourseSectionOne";
-import SkillineSection from "./SkillineSection";
-import WhyChoose from "./WhyChoose";
-import TestimonialSection from "./TestimonialSection";
-import BlogSection from "./BlogSection";
-import CtaSectionTwo from "./CtaSectionTwo";
-import CounterSection from "../about/CounterSection";
-import AboutSectionTwo from "../about/AboutSection";
 import DiscoverSection from "./DiscoverSection";
 import CareerHubs from "./CareerHubSection";
 import HowItWorks from "./HowItWorksSection";
 import WhatWeOffer from "./WhatWeOffer";
 import Tutorial from "./Tutorial";
-import Mission from "./Mission";
-import MeetTheTeam from "./TeamMember";
+import Founder from "./Founder";
+import Resource from './ResourceSection'
+import GivenTitle from "./GivenTitle";
 
 const HomeTwoMain = () => {
   return (
     <>
       <HeroSectionTwo />
       <ServiceSection />
-      <DiscoverSection />
-      <WhatWeOffer />
-      <CareerHubs />
-      <Tutorial />
+      <GivenTitle/>
+      <DiscoverSection id="discover-section" />
+      
+      <div className="sticky-sections">
+        <div className="card">
+          <WhatWeOffer />
+        </div>
+        <div className="card">
+          <CareerHubs />
+        </div>
+        <div className="card">
+          <Tutorial />
+        </div>
+        <div className="card">
+          <Resource />
+        </div>
+      </div>
+
       <HowItWorks />
-      <Mission />
-      <MeetTheTeam />
-      {/* <AboutSectionTwo />
-      <CourseSectionOne />
-      <SkillineSection />
-      <WhyChoose />
-      <CounterSection />
-      <TestimonialSection />
-      <BlogSection /> */}
-      {/* <CtaSectionTwo /> */}
+      <Founder />
+
+      <style jsx>{`
+        .sticky-sections {
+          position: relative;
+          z-index: 10;
+          height: 400vh; /* This height allows for three sections to stack */
+        }
+
+        .card {
+          width: 100vw;
+          height: 100vh;
+          position: sticky;
+          top: 0;
+        }
+
+        .card > * {
+          width: 100%;
+          height: 100%;
+        }
+      `}</style>
     </>
   );
 };
