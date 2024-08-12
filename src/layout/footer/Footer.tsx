@@ -1,149 +1,297 @@
-import Link from 'next/link';
-import React from 'react';
-import FooterLogo from '../../../public/assets/img/logo/eymhubscopy.png';
-import Image from 'next/image';
-import CopyrightArea from './copyright-area';
+import Link from "next/link";
+import React from "react";
+import FooterLogo from "../../../public/assets/img/logo/eymhubscopy.png";
+import Image from "next/image";
+import CopyrightArea from "./copyright-area";
 
 const Footer = () => {
   return (
     <>
       <footer>
-        <div className='footer__area footer-bg'>
-          <div className='footer__top pt-190 pb-40'>
-            <div className='container'>
-              <div className='row'>
-                <div className='col-xxl-3 col-xl-3 col-lg-3 col-md-4 col-sm-6'>
-                  <div className='footer__widget mb-50'>
-                    <div className='footer__widget-head mb-22'>
-                      <div className='footer__logo'>
-                        <Link href='/'>
-                          <Image
-                            src={FooterLogo}
-                            style={{ width: '200px', height: 'auto' }}
-                            alt='img not found'
-                          />
-                        </Link>
-                      </div>
-                    </div>
-                    <div className='footer__widget-body'>
-                      <p>Get started on figuring out your career path.</p>
+        <div className="bg-[#59637E]">
+          <div className="pt-[190px] pb-10">
+            <div className="container mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <div className="mb-12">
+                  <div className="mb-6">
+                    <p
+                      style={{
+                        color: "#EEC09F",
+                        fontFamily: "Avenir Light",
+                        fontSize: "24px",
+                      }}
+                    >
+                      MENU
+                    </p>
+                  </div>
+                  <ul
+                    className="text-gray-300"
+                    style={{
+                      color: "#EEC09F",
+                      fontFamily: "Avenir Light",
+                      fontSize: "16px",
+                    }}
+                  >
+                    <li className="mb-2">
+                      <Link href="/">Home</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">OUR SERVICES</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">PRICING</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">ABOUT US</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">Privacy Policy</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">Terms and Condition</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">Refund Policy</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">Shipping Policy</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">Accessibility Statement</Link>
+                    </li>
+                  </ul>
+                </div>
 
-                      <div className='footer__social'>
-                        <ul>
-                          <li>
-                            <Link href='https://www.facebook.com/'>
-                              <i className='fab fa-facebook-f'></i>
-                            </Link>
-                          </li>
-                          <li>
-                            <Link href='https://twitter.com/' className='tw'>
-                              <i className='fab fa-twitter'></i>
-                            </Link>
-                          </li>
-                          {/* <li>
-                            <Link
-                              href="https://www.pinterest.com/"
-                              className="pin"
-                            >
-                              <i className="fab fa-pinterest-p"></i>
-                            </Link>
-                          </li> */}
-                        </ul>
-                      </div>
-                    </div>
+                <div className="mb-12">
+                  <div className="mb-6">
+                    <p
+                      style={{
+                        fontFamily: "Avenir Light",
+                        fontSize: "24px",
+                        color: "#EEC09F",
+                      }}
+                    >
+                      OUR ADDRESS
+                    </p>
                   </div>
+                  <ul
+                    className="text-gray-300"
+                    style={{
+                      color: "#EEC09F",
+                      fontFamily: "Avenir Light",
+                      fontSize: "16px",
+                    }}
+                  >
+                    <li className="mb-2">
+                      <Link href="/about">1807 Crenshaw Blvd, Los Angeles</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">CA 90019, United States</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">+13238403556</Link>
+                    </li>
+                    <li className="mb-2">
+                      <Link href="/contact">info@educatingyoungminds.org</Link>
+                    </li>
+                  </ul>
                 </div>
-                <div className='col-xxl-2 offset-xxl-1 col-xl-2 offset-xl-1 col-lg-3 offset-lg-0 col-md-2 offset-md-1 col-sm-5 offset-sm-1'>
-                  <div className='footer__widget mb-50'>
-                    <div className='footer__widget-head mb-22'>
-                      <h3 className='footer__widget-title'>Company</h3>
-                    </div>
-                    <div className='footer__widget-body'>
-                      <div className='footer__link'>
-                        <ul>
-                          <li>
-                            <Link href='/about'>About</Link>
-                          </li>
-                          {/* <li>
-                            <Link href="/course-grid">Courses</Link>
-                          </li>
-                          <li>
-                            <Link href="/event-details">Events</Link>
-                          </li>
-                          <li>
-                            <Link href="/instructor">Instructor</Link>
-                          </li>
-                          <li>
-                            <Link href="/instructor">Career</Link>
-                          </li>
-                          <li>
-                            <Link href="/instructor">Become a Teacher</Link>
-                          </li> */}
-                          <li>
-                            <Link href='/contact'>Contact</Link>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
+
+                <div className="mb-12">
+                  <div className="mb-6">
+                    <p
+                      style={{
+                        fontFamily: "Avenir Light",
+                        fontSize: "24px",
+                        color: "#EEC09F",
+                      }}
+                    >
+                      OPEN HOURS
+                    </p>
                   </div>
+                  <ul
+                    className="text-gray-300"
+                    style={{
+                      color: "#EEC09F",
+                      fontFamily: "Avenir Light",
+                      fontSize: "16px",
+                    }}
+                  >
+                    <li className="mb-2">Mon - Fri: 8am - 8pm</li>
+                    <li className="mb-2">Saturday: 9am - 7pm</li>
+                    <li className="mb-2">Sunday: 9am - 8pm</li>
+                  </ul>
                 </div>
-                <div className='col-xxl-2 col-xl-2 col-lg-2 offset-lg-0 col-md-3 offset-md-1 col-sm-6'>
-                  <div className='footer__widget mb-50'>
-                    <div className='footer__widget-head mb-22'>
-                      <h3 className='footer__widget-title'>Platform</h3>
+
+                <div className="col-span-2">
+                  <div className="pl-0 md:pl-12">
+                    <div className="mb-6">
+                      <p
+                        style={{
+                          color: "#EEC09F",
+                          fontFamily: "Avenir Light",
+                          fontSize: "24px",
+                        }}
+                      >
+                        LEAVE YOUR MESSAGE HERE
+                      </p>
                     </div>
-                    <div className='footer__widget-body'>
-                      <div className='footer__link'>
-                        <ul>
-                          <li>
-                            <Link href='/instructor'>Browse Careers</Link>
-                          </li>
-                          <li>
-                            <Link href='/instructor'>Hubs</Link>
-                          </li>
-                          <li>
-                            <Link href='/instructor'>Partners</Link>
-                          </li>
-                          <li>
-                            <Link href='/blog'>News & Blogs</Link>
-                          </li>
-                          <li>
-                            <Link href='/about'>FAQs</Link>
-                          </li>
-                          {/* <li>
-                            <Link href="/course-grid">Tutorials</Link>
-                          </li> */}
-                        </ul>
+                    <form>
+                      <div className="flex flex-wrap -mx-2 mb-4">
+                        <div className="w-full md:w-1/2 px-2 mb-4 md:mb-0">
+                          <p
+                            style={{
+                              color: "#EEC09F",
+                              fontFamily: "Avenir Light",
+                              fontSize: "16px",
+                            }}
+                          >
+                            First name *
+                          </p>
+                          <input
+                            type="text"
+                            className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
+                          />
+                        </div>
+                        <div className="w-full md:w-1/2 px-2">
+                          <p
+                            style={{
+                              color: "#EEC09F",
+                              fontFamily: "Avenir Light",
+                              fontSize: "16px",
+                            }}
+                          >
+                            Last name *
+                          </p>
+                          <input
+                            type="text"
+                            className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
+                          />
+                        </div>
                       </div>
-                    </div>
-                  </div>
-                </div>
-                <div className='col-xxl-4 col-xl-4 col-lg-4 col-md-5 col-sm-6'>
-                  <div className='footer__widget footer__pl-70 mb-50'>
-                    <div className='footer__widget-head mb-22'>
-                      <h3 className='footer__widget-title'>Subscribe</h3>
-                    </div>
-                    <div className='footer__widget-body'>
-                      <div className='footer__subscribe'>
-                        <form action='#'>
-                          <div className='footer__subscribe-input mb-15'>
-                            <input
-                              type='email'
-                              placeholder='Your email address'
-                            />
-                            <button type='submit'>
-                              <i className='fas fa-arrow-right'></i>
-                              <i className='fas fa-arrow-right'></i>
-                            </button>
-                          </div>
-                        </form>
-                        <p>
-                          Get the latest news and updates right at your inbox.
+                      <div className="mb-4">
+                        <p
+                          style={{
+                            color: "#EEC09F",
+                            fontFamily: "Avenir Light",
+                            fontSize: "16px",
+                          }}
+                        >
+                          Email *
                         </p>
+                        <input
+                          type="email"
+                          className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
+                        />
                       </div>
-                    </div>
+                      <div className="mb-4">
+                        <p
+                          style={{
+                            color: "#EEC09F",
+                            fontFamily: "Avenir Light",
+                            fontSize: "16px",
+                          }}
+                        >
+                          Enter your message here
+                        </p>
+                        <textarea className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none h-32" />
+                      </div>
+                      <button
+                        type="submit"
+                        className="py-2 px-4 relative overflow-hidden"
+                        style={{
+                          width: "50%",
+                          border: "2px solid #EEC09F",
+                          fontWeight: "40px",
+                          borderRadius: "30px",
+                          height: "50px",
+                        }}
+                      >
+                        <span
+                          style={{
+                            fontFamily: "Avenir Light",
+                            color: "#EEC09F",
+                          }}
+                          className="flex items-center justify-center"
+                        >
+                          Submit
+                        </span>
+                      </button>
+                    </form>
                   </div>
                 </div>
+              </div>
+
+              {/* Subscription Area */}
+              <div className="pt-10 mt-10 ">
+                <h3
+                  style={{
+                    fontFamily: "Avenir Light",
+                    fontSize: "40px",
+                    color: "#EEC09F",
+                  }}
+                >
+                  DON'T MISS AN UPDATE
+                </h3>
+                <p
+                  style={{
+                    fontFamily: "Avenir Light",
+                    fontSize: "20px",
+                    color: "#EEC09F",
+                  }}
+                  className="mb-4"
+                >
+                  Describe the service and how customers or clients can benefit
+                  from it.
+                </p>
+                <form className=" items-center">
+                  <div className="w-full md:w-1/2 px-2">
+                    <p
+                      style={{
+                        color: "#EEC09F",
+                        fontFamily: "Avenir Light",
+                        fontSize: "16px",
+                      }}
+                    >
+                      Enter your message here
+                    </p>
+
+                    <input
+                      type="email"
+                      // placeholder="Your email address"
+                      className="w-full sm:w-auto p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] mr-4 mb-4 sm:mb-0 focus:outline-none"
+                    />
+                  </div>
+                  <div className="flex items-center mr-4">
+                    <input type="checkbox" id="newsletter" className="mr-2" />
+                    <label htmlFor="newsletter" className="text-[#EEC09F]">
+                      Yes, subscribe me to your newsletter.
+                    </label>
+
+                    <button
+                      type="submit"
+                      className="py-2 px-4 relative overflow-hidden"
+                      style={{
+                        width: "250px",
+                        border: "2px solid #EEC09F",
+                        fontWeight: "40px",
+                        borderRadius: "30px",
+                        height: "50px",
+                        marginLeft: '2rem'
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontFamily: "Avenir Light",
+                          color: "#EEC09F",
+                        }}
+                        className="flex items-center justify-center"
+                      >
+                        Submit
+                      </span>
+                    </button>
+                  </div>
+                </form>
               </div>
             </div>
           </div>
