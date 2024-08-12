@@ -1,38 +1,145 @@
-import React from 'react';
-import 'tailwindcss/tailwind.css';
+import React from "react";
+import "tailwindcss/tailwind.css";
+import { Box } from "@mui/material";
 
 const CareerHubs = () => {
   return (
-    <div className="w-full h-screen bg-[#ffffff] flex flex-col items-center">
-      <div className="w-full max-w-5xl flex flex-row">
-        <div className="w-1/2">
+    <div className="w-full h-screen bg-[#59637E] flex items-center justify-center">
+      <div className="w-full max-w-full grid grid-cols-3 gap-6 p-8">
+        {/* Image Column */}
+        <div className="col-span-1 pr-20 border-r border-[#E7BFAA] flex items-center">
           <img
             src="/assets/img/landing/London Abstract.png"
             alt="Career Hubs"
-            className="w-full h-full object-cover"
+            className="w-full h-auto object-cover rounded-lg"
           />
         </div>
-        <div className="w-1/2 flex flex-col justify-between p-8">
-          <h2 className="text-4xl font-serif text-[#61677A] mb-4">CAREER HUBS</h2>
-          <button className="text-lg font-serif text-[#61677A] mb-6 flex items-center">
-            Get Started <span className="ml-2">↘</span>
-          </button>
-          <p className="text-lg text-[#61677A] mb-8">
-            Explore our Career Hubs to find your future path. Each hub offers insights into fields like Arts, Health, Science, Tech, Trade, Sports, Education, Law, Agriculture, Green Careers, Music, and Entrepreneurship. Learn about job roles, skills, educational paths, and opportunities to make informed career decisions.
-          </p>
-          <div className="grid grid-cols-1 gap-4">
-            <div className="flex flex-row items-center border border-[#61677A] p-4">
-              <div className="text-lg text-[#61677A]">01 SELECT A HUB</div>
-            </div>
-            <div className="flex flex-row items-center border border-[#61677A] p-4">
-              <div className="text-lg text-[#61677A]">02 COMPLETE QUESTIONER</div>
-            </div>
-            <div className="flex flex-row items-center border border-[#61677A] p-4">
-              <div className="text-lg text-[#61677A]">03 COMPLETE INTERNSHIP</div>
-            </div>
-            <div className="flex flex-row items-center border border-[#61677A] p-4">
-              <div className="text-lg text-[#61677A]">04 GET CERTIFICATE</div>
-            </div>
+
+        {/* Content Column */}
+        <div className="col-span-1 px-4 border-r border-[#E7BFAA] flex flex-col justify-between">
+          <div>
+            <h3
+              className="text-[#E7BFAA] mb-4"
+              style={{
+                fontFamily: "Cormorant Garamond Light",
+                fontSize: "44px",
+              }}
+            >
+              12 Hubs with Curriculum
+            </h3>
+            <button
+              style={{
+                fontSize: "30px",
+                fontFamily: "Cormorant Garamond Light",
+              }}
+              className="text-[#E7BFAA] mb-6 flex items-center bg-transparent border-none p-2 rounded"
+            >
+              Get Started <span className="ml-2">↘</span>
+            </button>
+
+            <p
+              style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
+              className="text-[#E7BFAA] mt-30"
+            >
+              Explore over 250 listings to discover your future path. Each hub
+              offers insights into fields such as:
+            </p>
+
+            <ul
+              style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
+              className="list-disc text-[#E7BFAA] grid grid-cols-2 gap-x-6 mt-4"
+            >
+              <li>&#8226; Arts and Entertainment</li>
+              <li>&#8226; Health and Wellness</li>
+              <li>&#8226; Science</li>
+              <li>&#8226; Technology</li>
+              <li>&#8226; International Trade (Import/Export)</li>
+              <li>&#8226; Sports</li>
+              <li>&#8226; Education</li>
+              <li>&#8226; Government, Politics, and Law</li>
+              <li>&#8226; Farming and Agriculture</li>
+              <li>&#8226; Green Careers</li>
+              <li>&#8226; Music</li>
+              <li>&#8226; Entrepreneurship</li>
+            </ul>
+
+            <p
+              style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
+              className="text-[#E7BFAA] mt-4"
+            >
+              Learn about job roles, skills, educational paths, and
+              opportunities to make informed career decisions.
+            </p>
+          </div>
+        </div>
+
+        {/* Card List Column */}
+        <div className="col-span-1 pl-4">
+          <div className="space-y-4">
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px", 
+                borderBottom: "1px solid #E7BFAA", 
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span
+                className="text-[#E7BFAA]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+              >
+                01 SELECT A HUB
+              </span>
+            </Box>
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px", 
+                borderBottom: "1px solid #E7BFAA", 
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span
+                className="text-[#E7BFAA]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+              >
+                02 COMPLETE QUESTIONER
+              </span>
+            </Box>
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px", 
+                borderBottom: "1px solid #E7BFAA", 
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span
+                className="text-[#E7BFAA]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'capitalize' }}
+              >
+                03 COMPLETE INTERNSHIP / VOLENTEER SERVICE HOURS.
+              </span>
+            </Box>
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px", 
+                borderBottom: "1px solid #E7BFAA", 
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span
+                className="text-[#E7BFAA]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'capitalize' }}
+              >
+                04 CERTIFICATE FOR HIGH SCHOOL STUDENTS (ELECTIVES)
+              </span>
+            </Box>
           </div>
         </div>
       </div>

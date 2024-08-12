@@ -62,16 +62,47 @@ const menu_data: MenuItem[] = [
   // },
 
   {
-    id: 4,
-    title: "Blog",
-    link: "/blog",
+    id: 1,
+    title: "Home",
+    link: "/",
     },
 
+  //   {
+  //   id: 2,
+  //   hasDropdown: true,
+  //   title: "Our Services",
+
+  //   link: "/",
+  //   pluseIncon: true,
+  //   submenus: [
+  //     { title: "3 Tier Personal Assessment", link: "/shop" },
+  //     { title: "12 Hubs with Curriculum", link: "/shop-details" },
+  //     { title: "Tutorial", link: "/wishlist" },
+  //     { title: "Resources", link: "/cart" },
+  //   ],
+  // },
   {
-    id: 7,
-    title: "Pricing Plan",
+    id: 2,
+    title: "OUR SERVICES",
     link: "/price-plan",
-  }
+  },
+  {
+    id: 3,
+    title: "PLANS",
+    link: "/price-plan",
+  },
+  {
+    id: 4,
+    title: "BLOG",
+    link: "/blog",
+    },
+    {
+      id: 5,
+      title: "ABOUT US",
+      link: "/blog",
+      },
+
+  
 
 ];
 

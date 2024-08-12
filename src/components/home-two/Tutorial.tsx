@@ -1,36 +1,117 @@
-import React from 'react';
-import 'tailwindcss/tailwind.css';
+import React from "react";
+import "tailwindcss/tailwind.css";
+import {
+  Container,
+  Typography,
+  Box,
+  Grid,
+  Button,
+  Divider,
+} from "@mui/material";
 
 const Tutorial = () => {
   return (
-    <div className="w-full h-screen bg-gradient-to-br from-[#CF8F65] to-[#D9B7B4] flex flex-col items-center justify-center">
-      <div className="w-full max-w-6xl flex flex-col lg:flex-row items-center lg:items-start">
-        <div className="lg:w-2/5 p-8 text-center lg:text-left">
-          <h2 className="text-4xl font-serif text-[#50434B] mb-4">Tutorial</h2>
-          <button className="text-lg font-semibold text-[#fff] bg-[#50434B] hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0">
+    <div className="w-full h-screen bg-[#DD9D6F] flex flex-col items-center justify-center">
+      <div className="w-full max-w-full flex flex-col lg:flex-row items-center lg:items-start">
+        {/* Text Section */}
+        <div
+          className=" px-8 lg:px-16 text-center lg:text-left border-r-2 border-[#59637E]"
+          style={{ width: "48%", height: "100%" }}
+        >
+          {" "}
+          
+          <h3
+            style={{
+              fontSize: "44px",
+              fontFamily: "Cormorant Garamond Light",
+              marginTop: "4rem",
+            }}
+            className=" text-[#59637E] mb-4"
+          >
+            EYM Tutorial
+          </h3>
+          <button style={{
+                fontSize: "30px",
+                fontFamily: "Cormorant Garamond Light",
+                color: "#59637E",
+                textTransform: "none",
+              }} className="text-lg font-semibold text-[#59637] bg-transparent border-none hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0">
             Get Started <span className="ml-2">↘</span>
           </button>
-          <p className="text-lg text-[#50434B] mb-8">
-            Immerse yourself in interactive learning experiences tailored for students. Explore specialized sessions designed to enhance your skills and knowledge across diverse subjects. From mastering new technologies to refining academic fundamentals, our tutorials empower you to excel in your educational journey and prepare for future success.
+          <p className="text-[#59637E] mb-8" style={{
+                fontFamily: "Avenir Light",
+                fontSize: "20px",
+                marginTop: "6rem",
+              }}>
+            Immerse yourself in interactive learning experiences tailored for
+            students. Explore specialized sessions designed to enhance your
+            skills and knowledge across diverse subjects. From mastering new
+            technologies to refining academic fundamentals, our tutorials
+            empower you to excel in your educational journey and prepare for
+            future success.
           </p>
         </div>
-        <div className="lg:w-3/5 grid grid-cols-1 lg:grid-cols-2 gap-6 p-8">
-          <div className="bg-white shadow-lg rounded-lg border border-[#50434B] p-6 flex items-center">
-            <div className="text-lg text-[#50434B]">01 INTERACTIVE SESSIONS</div>
+
+        {/* Grid Section */}
+        <div
+          className=" px-8 lg:px-16 flex flex-col border-r border-[#59637E]"
+          style={{ width: "50%" }}
+        >
+          <div className="flex items-center border-b border-[#59637E] p-4">
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px",
+
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+                01 Interactive 1 on 1 sessions (Mon-Thu and Saturdays)
+              </span>
+            </Box>
           </div>
-          <div className="bg-white shadow-lg rounded-lg border border-[#50434B] p-6 flex items-center">
-            <div className="text-lg text-[#50434B]">02 STEM SUBJECTS AND MORE</div>
+          <div className="flex items-center border-b border-[#59637E] p-4">
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px",
+
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+                02 STEM SUBJECTS AND MORE
+              </span>
+            </Box>
           </div>
-          <div className="bg-white shadow-lg rounded-lg border border-[#50434B] p-6 flex items-center lg:col-span-2">
-            <div className="text-lg text-[#50434B]">03 ACCESSIBLE ANYWHERE</div>
+          <div className="flex items-center border-b border-[#59637E] p-4">
+            <Box
+              className="flex flex-row items-center p-4"
+              sx={{
+                height: "150px",
+                justifyContent: "flex-start", 
+                textAlign: "left", 
+              }}
+            >
+              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+                03 ACCESSIBLE ANYWHERE
+              </span>
+            </Box>
           </div>
         </div>
-        <div className="lg:w-1/2 p-8">
-          <img
-            src="/assets/img/landing/Tutoring-session.png"
-            alt="Interactive Learning"
-            className="w-full h-full object-cover rounded-3xl shadow-lg"
-          />
+
+        {/* Image Section */}
+        <div className="lg:w-1/2 px-8 lg:px-16">
+          <div className="flex justify-center items-center p-4">
+            <img
+              className="w-160 h-120 object-cover rounded-full"
+              src="/assets/img/landing/Tutoring-session.png"
+              alt="Interactive Learning"
+            />
+          </div>
         </div>
       </div>
     </div>

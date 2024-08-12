@@ -10,21 +10,22 @@ import HeroShapeImage from "../../../public/assets/img/hero/hero-2/hero-shape-pu
 import Image from "next/image";
 import HeroPromotionIcon from "@/svg/hero-promotion-icon";
 import CountUpContent from "../common/counter/CountUpContent";
-import HeroOne from '../../../public/assets/img/hero/young-professional.jpg';
-import HeroTwo from '../../../public/assets/img/hero/desk.jpg';
-import heroDotImgTwo from '../../../public/assets/img/shape/hero/hero-1-dot.png';
-import circleImgThree from '../../../public/assets/img/shape/hero/hero-1-circle-3.png';
-import circleImgFour from '../../../public/assets/img/shape/hero/hero-1-circle-4.png';
+import HeroOne from "../../../public/assets/img/hero/young-professional.jpg";
+import HeroTwo from "../../../public/assets/img/hero/desk.jpg";
+import heroDotImgTwo from "../../../public/assets/img/shape/hero/hero-1-dot.png";
+import circleImgThree from "../../../public/assets/img/shape/hero/hero-1-circle-3.png";
+import circleImgFour from "../../../public/assets/img/shape/hero/hero-1-circle-4.png";
 
 const HeroSectionTwo = () => {
   return (
     <section
-    style={{
-      backgroundImage: `url('/assets/img/landing/Heroimg.png')`,
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-    }}
-    className="hero__area d-flex fix pt-12 h-screen">
+      style={{
+        backgroundImage: `url('/assets/img/landing/Heroimg.png')`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+      className="hero__area d-flex fix pt-12 h-screen"
+    >
       <div className="hero__shape">
         {/* <Image
           className="hero-1-circle"
@@ -50,38 +51,37 @@ const HeroSectionTwo = () => {
           <div className="row align-items-center">
             <div className="col-xxl-10 col-xl-10 col-lg-10 col-md-10">
               <div className="hero__content hero__content-2 p-relative z-index-1">
-                <h3 className="hero__title hero__title-2" 
-                style={{
-                  color: "#CC5400",
-                  fontSize: "100px",
-
-                }}>
-                  Collaborative <br /> Career
-                  <span className="yellow-shape" style={{color: "#FFA500"}}>
-                    {" "}
-                    and{" "}
-                    <Image
-                      src={YellowBg}
-                      style={{ width: "auto", height: "auto" }}
-                      alt="yellow-shape"
-                    />{" "}
-                  </span>
-                  Education Guide
+                <h3
+                  className="hero__title hero__title-2"
+                  style={{
+                    color: "#CC5400",
+                    fontSize: "100px",
+                    fontFamily: "Cormorant Garamond Light",
+                  }}
+                >
+                  Collaborative Career
+                  <br />
+                  and Education Guide
                 </h3>
-                <div style={{
-  backgroundColor: "#E9E8E8", // Grey background with 50% opacity
-  borderRadius: "30px", // Adjust the border radius as needed
-  padding: "5px", // Optional: Add some padding for better spacing
-  opacity: "0.8", // 80% opacity
-}}>
-  <p style={{
-    color: "#59637E",
-    fontSize: "20px",
-    fontWeight: "bold",
-  }}>
-    Guiding you to your ideal Career and Education Path through Personal Assessments, Career Hubs, and Tutorials
-</p>
-</div>
+                <div
+                  style={{
+                    backgroundColor: "#E9E8E8",
+                    borderRadius: "30px",
+                    padding: "5px",
+                    opacity: "0.8",
+                  }}
+                >
+                  <p
+                    style={{
+                      color: "#59637E",
+                      fontSize: "20px",
+                      fontWeight: "bold",
+                    }}
+                  >
+                    Guiding you to your ideal Career and Education Path through
+                    Personal Assessments, Career Hubs, and Tutorials
+                  </p>
+                </div>
                 {/* <p>2 passes (with access to all classes) for $240</p> */}
 
                 {/* <div className="hero__search">
@@ -147,16 +147,17 @@ const HeroSectionTwo = () => {
               </div>
             </div> */}
             <div className="col-xxl-2 col-xl-2 col-lg-2 col-md-2">
-            <Link href="/sign-up" legacyBehavior>
-  <a className="
+              <Link href="/sign-up" legacyBehavior>
+                <a
+                  className="
     bg-[#CC5400]
     text-white font-bold py-4 px-8 rounded-full text-xl inline-block text-center
-    w-48 h-48 flex items-center justify-center">
-    Get Started
-  </a>
-</Link>
-</div>
-
+    w-48 h-48 flex items-center justify-center"
+                >
+                  Get Started
+                </a>
+              </Link>
+            </div>
           </div>
         </div>
       </div>
