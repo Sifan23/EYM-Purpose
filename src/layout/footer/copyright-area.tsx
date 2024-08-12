@@ -7,6 +7,7 @@ const CopyrightArea = ({ wrapperClass, footerClass }: any) => {
       className={
         footerClass ? `footer__bottom ${footerClass}` : 'footer__bottom'
       }
+      style={{ backgroundColor: '#EEC09F', height: '150px' }}
     >
       <div className='container'>
         <div className='row'>
@@ -14,15 +15,23 @@ const CopyrightArea = ({ wrapperClass, footerClass }: any) => {
             <div
               className={
                 wrapperClass
-                  ? `footer__copyright text-center ${wrapperClass}`
-                  : 'footer__copyright text-center'
+                  ? `footer__copyright flex justify-between items-center px-6 ${wrapperClass}`
+                  : 'footer__copyright flex justify-between items-center px-6'
               }
+              style={{marginTop: '4rem'}}
             >
-              <p>
-                © 2024 EYM Hubs, All Rights Reserved.
-                {/* Design By{" "}
-                <Link href="/">Theme Pure</Link> */}
-              </p>
+              <div className="flex space-x-20"> {/* Increased spacing */}
+              <Link href="https://www.instagram.com" className="text-[#374558] hover:text-white">
+                  INSTAGRAM
+                </Link>
+                <Link href="https://www.facebook.com" className="text-[#374558] hover:text-white">
+                  FACEBOOK
+                </Link>
+                <Link href="https://www.twitter.com" className="text-[#374558] hover:text-white">
+                  X 
+                </Link>
+              </div>
+              <p className="text-[#374558]" style={{fontSize: '18px'}}>© 2024 EYM Hubs, All Rights Reserved.</p>
             </div>
           </div>
         </div>
