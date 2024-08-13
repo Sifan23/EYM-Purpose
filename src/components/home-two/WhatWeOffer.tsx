@@ -14,7 +14,7 @@ import PsychologyIcon from "@mui/icons-material/Psychology";
 const WhatWeOffer = () => {
   return (
     <Box className="bg-[#E7BFAA] min-h-screen py-8">
-      <Container maxWidth="2xl">
+      <Container maxWidth={false} sx={{ padding: 0 }}>
         <Typography
           style={{
             marginTop: "1rem",
