@@ -18,7 +18,7 @@ const HomeTwoMain = () => {
       <HeroSectionTwo />
       <ServiceSection />
       <GivenTitle/>
-      <DiscoverSection id="discover-section" />
+      <DiscoverSection />
       
       <div className="sticky-sections">
         <div className="card">
