@@ -51,7 +51,7 @@ const MeetTeamSection = () => {
           <img
             style={{ width: "340px", height: "480px" }} 
             className="object-cover rounded-full"
-            src="/assets/img/landing/todd.png"
+            src="/assets/img/landing/todd.jpeg"
             alt="Interactive Learning"
           />
 
