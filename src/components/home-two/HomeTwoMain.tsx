@@ -21,7 +21,7 @@ const HomeTwoMain = () => {
       <DiscoverSection />
       
       <div className="sticky-sections">
-        <div className="card">
+        <div className="what__card">
           <WhatWeOffer />
         </div>
         <div id="career-hubs" className="card">
@@ -45,11 +45,18 @@ const HomeTwoMain = () => {
           height: 400vh; /* This height allows for three sections to stack */
         }
 
+        .what__card {
+          width: 100vw;
+          height: 100vh;
+          position: sticky;
+          top: 0vh;;
+        }
+
         .card {
           width: 100vw;
           height: 100vh;
           position: sticky;
-          top: 0;
+          top: 20vh;;
         }
 
         .card > * {
