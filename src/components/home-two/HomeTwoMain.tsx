@@ -24,13 +24,13 @@ const HomeTwoMain = () => {
         <div className="card">
           <WhatWeOffer />
         </div>
-        <div className="card">
+        <div id="career-hubs" className="card">
           <CareerHubs />
         </div>
-        <div className="card">
+        <div id="tutorial" className="card">
           <Tutorial />
         </div>
-        <div className="card">
+        <div id="resource" className="card">
           <Resource />
         </div>
       </div>

@@ -18,34 +18,44 @@ const Menu = () => {
   };
 
   return (
-    <>
+    <ul className="menu">
       {menu_data?.length &&
         menu_data.map((item) => (
           <li
-            id={`#${item.id_section}`}
             key={item.id}
-            className={`relative ${item.hasDropdown ? "menu-item-has-children mr-4" : ""} ${activeId === item.id ? "text-orange-500 underline" : ""}`}
+            className={`relative ${item.hasDropdown ? "menu-item-has-children" : ""} ${activeId === item.id ? "text-orange-500 underline" : ""}`}
             onClick={() => handleClick(item.id)}
           >
             <Link 
-              href={item.id_section ? `#${item.id_section}` : item.link}
+              href={item.link || "#"} 
               className={`text-white ${activeId === item.id ? "text-orange-500 underline" : ""}`}
             >
               {item.title}
             </Link>
             {item.hasDropdown && (
               <ul className={`submenu absolute left-0 mt-2 ${activeId === item.id ? "block" : "hidden"}`}>
-                {item?.submenus?.length &&
-                  item.submenus.map((data, index) => (
-                    <li key={index}>
-                      <Link href={data?.link} className="text-orange-500">{data.title}</Link>
+                {item.submenus?.length &&
+                  item.submenus.map((data) => (
+                    <li key={data.id}>
+                      <a 
+                        href={data.link || "#"} 
+                        className="text-orange-500"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          if (data.link) {
+                            document.querySelector(data.link)?.scrollIntoView({ behavior: "smooth" });
+                          }
+                        }}
+                      >
+                        {data.title}
+                      </a>
                     </li>
                   ))}
               </ul>
             )}
           </li>
         ))}
-    </>
+    </ul>
   );
 };
 
