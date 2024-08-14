@@ -8,7 +8,7 @@ import ServicesIconThree from "@/svg/services-icon-tree";
 
 const ServiceSection = () => {
   return (
-    <section id="service-section" className="services__area pt-115 pb-40">
+    <section id="service-section" className="services__area pt-115 pb-20">
       <div className="container">
         <div className="row">
           <div className="col-xxl-8 offset-xxl-3 col-xl-6 offset-xl-3">
@@ -157,6 +157,35 @@ const ServiceSection = () => {
             </div>
           </div>
         </div>
+        <div className="row">
+          <div className="col-xxl-8 offset-xxl-3 col-xl-6 offset-xl-3 pt-20">
+        <div className="section__title-wrapper section-padding mb-6 text-center">
+        <h2
+              className="section__title"
+              style={{
+                fontFamily: "Cormorant Garamond Light",
+                fontSize: "60px",
+                color: "#000000",
+                textTransform: "none",
+                whiteSpace: "nowrap", 
+                overflow: "hidden",
+                textOverflow: "ellipsis", 
+              }}
+            >
+              If you will share your truth
+            </h2>
+            <p
+                style={{
+                  fontFamily: "Cormorant Garamond Light",
+                  fontSize: "24px",
+                  color: "#324158",
+                }}
+              >
+               we’ll impact your educational and professional trajectory
+            </p>
+            </div>
+            </div>
+            </div>
       </div>
     </section>
   );
