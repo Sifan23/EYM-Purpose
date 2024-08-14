@@ -1,6 +1,7 @@
 import React from "react";
 import "tailwindcss/tailwind.css";
 import { Box } from "@mui/material";
+import Link from "next/link";
 
 const ResourceSection = () => {
   return (
@@ -27,6 +28,7 @@ const ResourceSection = () => {
             >
               RESOURCE
             </h3>
+            <Link href="/sign-up" passHref>
             <button
               style={{
                 fontSize: "30px",
@@ -36,7 +38,7 @@ const ResourceSection = () => {
             >
               Get Started <span className="ml-2">↘</span>
             </button>
-
+            </Link>
             <p
               style={{ fontFamily: "Avenir Light", fontSize: "20px", marginTop: '4rem' }}
               className="text-[#E7BFAA] mt-30"
