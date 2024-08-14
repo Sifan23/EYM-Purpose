@@ -88,18 +88,18 @@ const menu_data: MenuItem[] = [
   },
   {
     id: 3,
-    title: "PLANS",
-    link: "/price-plan",
-  },
-  {
-    id: 4,
     title: "BLOG",
     link: "/blog",
     },
+  {
+    id: 4,
+    title: "PLANS",
+    link: "/price-plan",
+  },
     {
       id: 5,
       title: "ABOUT US",
-      link: "/blog",
+      link: "/about-us",
       },
 
   
