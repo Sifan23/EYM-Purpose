@@ -56,6 +56,8 @@ const Wrapper: React.FC<WrapperProps> = ({ children }) => {
             return <HeaderTwo />;
           case '/price-plan':
             return <HeaderTwo />;
+          case '/about-us':
+              return <HeaderTwo />;
           default:
             return <HeaderFive />;
         }

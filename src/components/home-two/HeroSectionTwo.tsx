@@ -76,10 +76,11 @@ const HeroSectionTwo = () => {
                       color: "#59637E",
                       fontSize: "20px",
                       fontWeight: "bold",
+                      paddingLeft: '5px'
                     }}
                   >
                     Guiding you to your ideal Career and Education Path through
-                    Personal Assessments, Career Hubs, and Tutorials
+                    Personal Assessments, 12 Hubs, Tutorials and Resources
                   </p>
                 </div>
                 {/* <p>2 passes (with access to all classes) for $240</p> */}

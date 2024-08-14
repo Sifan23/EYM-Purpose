@@ -49,20 +49,42 @@ const CareerHubs = () => {
               style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
               className="list-disc text-[#E7BFAA] grid grid-cols-2 gap-x-6 mt-4"
             >
-              <li>&#8226; Arts and Entertainment</li>
-              <li>&#8226; Health and Wellness</li>
-              <li>&#8226; Science</li>
-              <li>&#8226; Technology</li>
-              <li>&#8226; International Trade (Import/Export)</li>
-              <li>&#8226; Sports</li>
-              <li>&#8226; Education</li>
-              <li>&#8226; Government, Politics, and Law</li>
-              <li>&#8226; Farming and Agriculture</li>
-              <li>&#8226; Green Careers</li>
-              <li>&#8226; Music</li>
-              <li>&#8226; Entrepreneurship</li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Arts and Entertainment
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Health and Wellness
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Science
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Technology
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}> &#8226; Sports</li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Education
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Entrepreneurship
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Farming and Agriculture
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Green Careers
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>&#8226; Music</li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; International Trade <br />
+              <span style={{ marginLeft: "-6px" }}>(Import/Export)</span>
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+              &#8226; Government, Politics, and
+                <br />
+                <span style={{ marginLeft: "-6px" }}>Law</span>
+              </li>
             </ul>
-
             <p
               style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
               className="text-[#E7BFAA] mt-4"
@@ -79,10 +101,10 @@ const CareerHubs = () => {
             <Box
               className="flex flex-row items-center p-4"
               sx={{
-                height: "150px", 
-                borderBottom: "1px solid #E7BFAA", 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                height: "150px",
+                borderBottom: "1px solid #E7BFAA",
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
               <span
@@ -95,10 +117,10 @@ const CareerHubs = () => {
             <Box
               className="flex flex-row items-center p-4"
               sx={{
-                height: "150px", 
-                borderBottom: "1px solid #E7BFAA", 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                height: "150px",
+                borderBottom: "1px solid #E7BFAA",
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
               <span
@@ -111,15 +133,19 @@ const CareerHubs = () => {
             <Box
               className="flex flex-row items-center p-4"
               sx={{
-                height: "150px", 
-                borderBottom: "1px solid #E7BFAA", 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                height: "150px",
+                borderBottom: "1px solid #E7BFAA",
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
               <span
                 className="text-[#E7BFAA]"
-                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'capitalize' }}
+                style={{
+                  fontFamily: "Avenir Light",
+                  fontSize: "26px",
+                  textTransform: "capitalize",
+                }}
               >
                 03 COMPLETE INTERNSHIP / VOLENTEER SERVICE HOURS.
               </span>
@@ -127,15 +153,19 @@ const CareerHubs = () => {
             <Box
               className="flex flex-row items-center p-4"
               sx={{
-                height: "150px", 
-                borderBottom: "1px solid #E7BFAA", 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                height: "150px",
+                borderBottom: "1px solid #E7BFAA",
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
               <span
                 className="text-[#E7BFAA]"
-                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'capitalize' }}
+                style={{
+                  fontFamily: "Avenir Light",
+                  fontSize: "26px",
+                  textTransform: "capitalize",
+                }}
               >
                 04 CERTIFICATE FOR HIGH SCHOOL STUDENTS (ELECTIVES)
               </span>
