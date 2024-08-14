@@ -31,7 +31,7 @@ const ServiceSection = () => {
                   color: "#324158",
                 }}
               >
-                for high school students
+                for high school students and young adults
               </p>
             </div>
           </div>
