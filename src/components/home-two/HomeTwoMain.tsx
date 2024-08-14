@@ -17,7 +17,7 @@ const HomeTwoMain = () => {
     <>
       <HeroSectionTwo />
       <ServiceSection />
-      <GivenTitle/>
+      {/* <GivenTitle/> */}
       <DiscoverSection />
       
       <div className="sticky-sections">
