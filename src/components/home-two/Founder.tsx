@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 function Founder() {
@@ -52,6 +53,7 @@ function Founder() {
           >
             innovation.
           </h3>
+          <Link href="/about-us" passHref>
           <button
             style={{
               fontSize: "30px",
@@ -64,6 +66,7 @@ function Founder() {
           >
             The Team ↘
           </button>
+          </Link>
           <img
             className="w-160 h-120 object-cover rounded-full"
             src="/assets/img/landing/angeles.png"

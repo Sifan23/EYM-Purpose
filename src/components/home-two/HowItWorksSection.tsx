@@ -66,7 +66,7 @@ const HowItWorks: React.FC = () => (
       <InfoCard
         image="/assets/img/landing/parents.png"
         title="Young Adults"
-        description="Transitioning from high school to the workforce or higher education? Our platform provides young adults with tools to explore career paths, refine skills, and receive actionable advice to kickstart their professional journey."
+        description="Transitioning from high school to the workforce or higher education? Our platform provides young adults with tools to explore career paths, refine skills, and receive actionable advice to kick-start their professional journey."
       />
       <InfoCard
         image="/assets/img/landing/high-school.jpg"

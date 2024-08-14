@@ -44,7 +44,7 @@ const Tutorial = () => {
           </button>
           </Link>
           <p
-            className="text-[#59637E] mb-8"
+            className="text-[#59637E] mb-8 text-left"
             style={{
               fontFamily: "Avenir Light",
               fontSize: "20px",
@@ -77,7 +77,7 @@ const Tutorial = () => {
             >
               <span
                 className="text-xl text-[#59637E]"
-                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'uppercase' }}
               >
                 01 Interactive 1 on 1 sessions (Mon-Thu and Saturdays)
               </span>

@@ -77,7 +77,7 @@ const HeroSectionTwo = () => {
                       color: "#000",
                       fontSize: "24px",
                       fontWeight: "bold",
-                      paddingLeft: '6px',
+                      paddingLeft: "6px",
                       paddingRight: "0px",
                       fontFamily: "Cormorant Garamond Light",
                     }}
@@ -154,9 +154,9 @@ const HeroSectionTwo = () => {
               <Link href="/sign-up" legacyBehavior>
                 <a
                   className="
-    bg-[#CC5400]
-    text-white font-bold py-4 px-8 rounded-full text-xl inline-block text-center
-    w-48 h-48 flex items-center justify-center"
+        bg-[#CC5400] text-white font-bold py-4 px-8 rounded-full text-xl inline-block text-center
+        w-48 h-48 flex items-center justify-center
+        hover:bg-[#59637E] hover:text-[#000]"
                 >
                   Get Started
                 </a>
