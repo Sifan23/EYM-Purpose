@@ -8,6 +8,7 @@ import {
   Button,
   Divider,
 } from "@mui/material";
+import Link from "next/link";
 
 const Tutorial = () => {
   return (
@@ -19,7 +20,6 @@ const Tutorial = () => {
           style={{ width: "48%", height: "100%" }}
         >
           {" "}
-          
           <h3
             style={{
               fontSize: "44px",
@@ -30,19 +30,27 @@ const Tutorial = () => {
           >
             EYM Tutorial
           </h3>
-          <button style={{
-                fontSize: "30px",
-                fontFamily: "Cormorant Garamond Light",
-                color: "#59637E",
-                textTransform: "none",
-              }} className="text-lg font-semibold text-[#59637] bg-transparent border-none hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0">
+          <Link href="/sign-up" passHref>
+          <button
+            style={{
+              fontSize: "30px",
+              fontFamily: "Cormorant Garamond Light",
+              color: "#59637E",
+              textTransform: "none",
+            }}
+            className="text-lg font-semibold text-[#59637] bg-transparent border-none hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0"
+          >
             Get Started <span className="ml-2">↘</span>
           </button>
-          <p className="text-[#59637E] mb-8" style={{
-                fontFamily: "Avenir Light",
-                fontSize: "20px",
-                marginTop: "6rem",
-              }}>
+          </Link>
+          <p
+            className="text-[#59637E] mb-8"
+            style={{
+              fontFamily: "Avenir Light",
+              fontSize: "20px",
+              marginTop: "6rem",
+            }}
+          >
             Immerse yourself in interactive learning experiences tailored for
             students. Explore specialized sessions designed to enhance your
             skills and knowledge across diverse subjects. From mastering new
@@ -63,11 +71,14 @@ const Tutorial = () => {
               sx={{
                 height: "150px",
 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
-              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+              <span
+                className="text-xl text-[#59637E]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+              >
                 01 Interactive 1 on 1 sessions (Mon-Thu and Saturdays)
               </span>
             </Box>
@@ -78,11 +89,14 @@ const Tutorial = () => {
               sx={{
                 height: "150px",
 
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
-              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+              <span
+                className="text-xl text-[#59637E]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+              >
                 02 STEM SUBJECTS AND MORE
               </span>
             </Box>
@@ -92,11 +106,14 @@ const Tutorial = () => {
               className="flex flex-row items-center p-4"
               sx={{
                 height: "150px",
-                justifyContent: "flex-start", 
-                textAlign: "left", 
+                justifyContent: "flex-start",
+                textAlign: "left",
               }}
             >
-              <span className="text-xl text-[#59637E]"  style={{ fontFamily: "Avenir Light", fontSize: "26px" }}>
+              <span
+                className="text-xl text-[#59637E]"
+                style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
+              >
                 03 ACCESSIBLE ANYWHERE
               </span>
             </Box>

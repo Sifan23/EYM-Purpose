@@ -1,6 +1,7 @@
 import React from "react";
 import "tailwindcss/tailwind.css";
 import { Box } from "@mui/material";
+import Link from "next/link";
 
 const CareerHubs = () => {
   return (
@@ -27,16 +28,17 @@ const CareerHubs = () => {
             >
               12 Hubs with Curriculum
             </h3>
-            <button
-              style={{
-                fontSize: "30px",
-                fontFamily: "Cormorant Garamond Light",
-              }}
-              className="text-[#E7BFAA] mb-6 flex items-center bg-transparent border-none p-2 rounded"
-            >
-              Get Started <span className="ml-2">↘</span>
-            </button>
-
+            <Link href="/sign-up" passHref>
+              <button
+                style={{
+                  fontSize: "30px",
+                  fontFamily: "Cormorant Garamond Light",
+                }}
+                className="text-[#E7BFAA] mb-6 flex items-center bg-transparent border-none p-2 rounded"
+              >
+                Get Started <span className="ml-2">↘</span>
+              </button>
+            </Link>
             <p
               style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
               className="text-[#E7BFAA] mt-30"
@@ -50,37 +52,42 @@ const CareerHubs = () => {
               className="list-disc text-[#E7BFAA] grid grid-cols-2 gap-x-6 mt-4"
             >
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Arts and Entertainment
+                &#8226; Arts and Entertainment
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Health and Wellness
+                &#8226; Health and Wellness
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Science
+                &#8226; Science
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Technology
-              </li>
-              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}> &#8226; Sports</li>
-              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Education
+                &#8226; Technology
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Entrepreneurship
+                {" "}
+                &#8226; Sports
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Farming and Agriculture
+                &#8226; Education
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Green Careers
-              </li>
-              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>&#8226; Music</li>
-              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; International Trade <br />
-              <span style={{ marginLeft: "-6px" }}>(Import/Export)</span>
+                &#8226; Entrepreneurship
               </li>
               <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
-              &#8226; Government, Politics, and
+                &#8226; Farming and Agriculture
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+                &#8226; Green Careers
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+                &#8226; Music
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+                &#8226; International Trade <br />
+                <span style={{ marginLeft: "-6px" }}>(Import/Export)</span>
+              </li>
+              <li style={{ textIndent: "-1em", paddingLeft: "1em" }}>
+                &#8226; Government, Politics, and
                 <br />
                 <span style={{ marginLeft: "-6px" }}>Law</span>
               </li>
