@@ -56,7 +56,7 @@ const HomeTwoMain = () => {
           width: 100vw;
           height: 100vh;
           position: sticky;
-          top: 20vh;;
+          top: 18vh;;
         }
 
         .card > * {
