@@ -41,7 +41,7 @@ const MissionSection = () => {
         {/* Image Grid */}
         <div className="w-1/2 bg-[#7C859E] flex items-center justify-center">
           <img
-            className="h-120 w-160 object-cover rounded-l-full rounded-r-full"
+            className="h-120 w-[700px] object-cover rounded-l-full rounded-r-full"
             src="/assets/img/landing/mission.png"
             alt="Mission Image"
           />
