@@ -67,16 +67,19 @@ const HeroSectionTwo = () => {
                   style={{
                     backgroundColor: "#E9E8E8",
                     borderRadius: "30px",
-                    padding: "5px",
+                    paddingTop: "5px",
+                    paddingBottom: "5px",
                     opacity: "0.8",
                   }}
                 >
                   <p
                     style={{
-                      color: "#59637E",
-                      fontSize: "20px",
+                      color: "#000",
+                      fontSize: "24px",
                       fontWeight: "bold",
-                      paddingLeft: '5px'
+                      paddingLeft: '6px',
+                      paddingRight: "0px",
+                      fontFamily: "Cormorant Garamond Light",
                     }}
                   >
                     Guiding you to your ideal Career and Education Path through
