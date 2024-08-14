@@ -27,7 +27,7 @@ const HeaderTwo = () => {
           <div className="container">
             <div className="row align-items-center">
               <div className="col-xxl-3 col-xl-3 col-lg-4 col-md-2 col-sm-4 col-6">
-                <div className="header__left d-flex">
+                {/* <div className="header__left d-flex">
                   <div className="logo">
                     <Link href="/">
                       <Image
@@ -37,7 +37,7 @@ const HeaderTwo = () => {
                       />
                     </Link>
                   </div>
-                </div>
+                </div> */}
               </div>
               <div className="col-xxl-6 col-xl-6 col-lg-4 col-md-8 col-sm-4 col-12">
                 <div className="header__center d-flex justify-content-center">
