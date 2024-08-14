@@ -154,7 +154,7 @@ const CareerHubs = () => {
                   textTransform: "capitalize",
                 }}
               >
-                03 COMPLETE INTERNSHIP / VOLENTEER SERVICE HOURS.
+                03 COMPLETE INTERNSHIP / VOLUNTEER SERVICE HOURS
               </span>
             </Box>
             <Box
