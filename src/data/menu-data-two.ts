@@ -84,7 +84,7 @@ const menu_data: MenuItem[] = [
   {
     id: 2,
     title: "OUR SERVICES",
-    link: "/price-plan",
+    link: "/services",
   },
   {
     id: 3,
