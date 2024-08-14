@@ -9,7 +9,7 @@ function Founder() {
         style={{ fontFamily: "Cormorant Garamond Light", fontSize: "90px" }}
         className="text-[#0C1A2E] mb-8 text-left"
       >
-        Angeles Echolos-Brown
+        Angeles Echols-Brown
       </h2>
       <h2
         style={{ fontFamily: "Cormorant Garamond Light", fontSize: "36px" }}
