@@ -31,7 +31,7 @@ const CopyrightArea = ({ wrapperClass, footerClass }: any) => {
                   X 
                 </Link>
               </div>
-              <p className="text-[#374558]" style={{fontSize: '18px'}}>© 2024 EYM Hubs, All Rights Reserved.</p>
+              <p className="text-[#374558]" style={{fontSize: '18px'}}>© 2024 All Rights Reserved.</p>
             </div>
           </div>
         </div>
