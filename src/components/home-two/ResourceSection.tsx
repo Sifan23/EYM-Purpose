@@ -70,7 +70,7 @@ const ResourceSection = () => {
                 className="text-[#E7BFAA]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                01 COLLEGE RESOURCES
+                <span style={{ marginRight: "20px" }}>01</span> COLLEGE RESOURCES
               </span>
             </Box>
             <Box
@@ -86,7 +86,7 @@ const ResourceSection = () => {
                 className="text-[#E7BFAA]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                02 FINANCIAL AID
+                <span style={{ marginRight: "20px" }}>02</span> FINANCIAL AID
               </span>
             </Box>
             <Box
@@ -106,7 +106,7 @@ const ResourceSection = () => {
                   textTransform: "capitalize",
                 }}
               >
-                03 SCHOLARSHIPS
+                <span style={{ marginRight: "20px" }}>03</span> SCHOLARSHIPS
               </span>
             </Box>
             <Box
@@ -126,7 +126,7 @@ const ResourceSection = () => {
                   textTransform: "capitalize",
                 }}
               >
-                04 EMERGENCY CONTACT CATALOG
+                04 EMOTIONAL SUPPORT
               </span>
             </Box>
           </div>

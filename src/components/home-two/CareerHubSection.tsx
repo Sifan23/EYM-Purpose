@@ -10,8 +10,8 @@ const CareerHubs = () => {
       <div className="w-full max-w-full grid grid-cols-3 gap-6 p-8">
         {/* Image Column */}
         <div className="col-span-1 pr-20 border-r border-[#E7BFAA] flex items-center">
-        <div className="w-full h-full">
-          <ImageSlider/>
+          <div className="w-full h-full">
+            <ImageSlider />
           </div>
         </div>
 
@@ -117,7 +117,8 @@ const CareerHubs = () => {
                 className="text-[#E7BFAA]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                01 SELECT A HUB
+                <span style={{ marginRight: "20px" }}>01</span>
+                SELECT A HUB
               </span>
             </Box>
             <Box
@@ -133,7 +134,8 @@ const CareerHubs = () => {
                 className="text-[#E7BFAA]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                02 COMPLETE QUESTIONER
+                <span style={{ marginRight: "20px" }}>02</span> COMPLETE
+                QUESTIONER
               </span>
             </Box>
             <Box
@@ -153,7 +155,11 @@ const CareerHubs = () => {
                   textTransform: "capitalize",
                 }}
               >
-                03 COMPLETE INTERNSHIP / VOLUNTEER SERVICE HOURS
+                <span style={{ display: "inline-block", width: "40px" }}>
+                  03
+                </span>
+                COMPLETE INTERNSHIP / <br />
+                <span style={{marginLeft: '2.2rem'}}>VOLUNTEER SERVICE HOURS</span>
               </span>
             </Box>
             <Box

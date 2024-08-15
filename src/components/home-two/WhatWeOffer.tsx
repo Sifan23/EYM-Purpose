@@ -114,7 +114,7 @@ const WhatWeOffer = () => {
                     className="text-lg text-[#59637E]"
                     style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
                   >
-                    01 PERSONALITY (MBTI)
+                    <span style={{ marginRight: "20px" }}>01</span> PERSONALITY (MBTI)
                   </Typography>
                 </Box>
               </Grid>
@@ -132,7 +132,7 @@ const WhatWeOffer = () => {
                     className="text-lg text-[#59637E]"
                     style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
                   >
-                    02 INTEREST
+                    <span style={{ marginRight: "20px" }}>02</span> INTEREST
                   </Typography>
                 </Box>
               </Grid>
@@ -149,7 +149,7 @@ const WhatWeOffer = () => {
                     className="text-lg text-[#59637E]"
                     style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
                   >
-                    03 APTITUDE
+                    <span style={{ marginRight: "20px" }}>03</span> APTITUDE
                   </Typography>
                 </Box>
               </Grid>

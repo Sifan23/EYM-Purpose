@@ -21,7 +21,7 @@ const HomeTwoMain = () => {
       <DiscoverSection />
       
       <div className="sticky-sections">
-        <div className="what__card">
+        <div id="what-we-offer" className="what__card">
           <WhatWeOffer />
         </div>
         <div id="career-hubs" className="card">

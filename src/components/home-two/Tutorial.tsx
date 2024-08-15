@@ -31,17 +31,17 @@ const Tutorial = () => {
             EYM Tutorial
           </h3>
           <Link href="/sign-up" passHref>
-          <button
-            style={{
-              fontSize: "30px",
-              fontFamily: "Cormorant Garamond Light",
-              color: "#59637E",
-              textTransform: "none",
-            }}
-            className="text-lg font-semibold text-[#59637] bg-transparent border-none hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0"
-          >
-            Get Started <span className="ml-2">↘</span>
-          </button>
+            <button
+              style={{
+                fontSize: "30px",
+                fontFamily: "Cormorant Garamond Light",
+                color: "#59637E",
+                textTransform: "none",
+              }}
+              className="text-lg font-semibold text-[#59637] bg-transparent border-none hover:bg-[#3b3b3b] transition duration-300 py-2 px-4 rounded-lg mb-6 flex items-center mx-auto lg:mx-0"
+            >
+              Get Started <span className="ml-2">↘</span>
+            </button>
           </Link>
           <p
             className="text-[#59637E] mb-8 text-left"
@@ -62,7 +62,7 @@ const Tutorial = () => {
 
         {/* Grid Section */}
         <div
-          className=" px-8 lg:px-16 flex flex-col border-r border-[#59637E]"
+          className="  flex flex-col border-r border-[#59637E]"
           style={{ width: "50%" }}
         >
           <div className="flex items-center border-b border-[#59637E] p-4">
@@ -77,9 +77,15 @@ const Tutorial = () => {
             >
               <span
                 className="text-xl text-[#59637E]"
-                style={{ fontFamily: "Avenir Light", fontSize: "26px", textTransform: 'uppercase' }}
+                style={{
+                  fontFamily: "Avenir Light",
+                  fontSize: "26px",
+                  textTransform: "uppercase",
+                }}
               >
-                01 Interactive 1 on 1 sessions (Mon-Thu and Saturdays)
+                <span style={{ marginRight: "20px" }}>01</span>
+                Interactive 1 on 1 sessions <br/>
+                <span style={{marginLeft: '2.2rem'}}>(Mon-Thu and Saturdays)</span>
               </span>
             </Box>
           </div>
@@ -97,7 +103,8 @@ const Tutorial = () => {
                 className="text-xl text-[#59637E]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                02 STEM SUBJECTS AND MORE
+                <span style={{ marginRight: "20px" }}>02</span> STEM SUBJECTS
+                AND MORE
               </span>
             </Box>
           </div>
@@ -114,7 +121,8 @@ const Tutorial = () => {
                 className="text-xl text-[#59637E]"
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
-                03 ACCESSIBLE ANYWHERE
+                <span style={{ marginRight: "20px" }}>03</span> ACCESSIBLE
+                ANYWHERE
               </span>
             </Box>
           </div>
