@@ -27,6 +27,7 @@ const menu_data: MenuItem[] = [
     title: "OUR SERVICES",
     hasDropdown: true,
     submenus: [
+      { id: 6, title: "3 Tier Assessment", link: "#what-we-offer" },
       { id: 6, title: "Career Hubs", link: "#career-hubs" },
       { id: 7, title: "Tutorial", link: "#tutorial" },
       { id: 8, title: "Resource", link: "#resource" },
