@@ -109,7 +109,7 @@ const ResourceSection = () => {
                 <span style={{ marginRight: "20px" }}>03</span> SCHOLARSHIPS
               </span>
             </Box>
-            {/* <Box
+            <Box
               className="flex flex-row items-center p-4"
               sx={{
                 height: "150px", // Adjust height as needed
@@ -126,9 +126,9 @@ const ResourceSection = () => {
                   textTransform: "capitalize",
                 }}
               >
-                04 EMERGENCY CONTACT CATALOG
+                04 EMOTIONAL SUPPORT
               </span>
-            </Box> */}
+            </Box>
           </div>
         </div>
       </div>
