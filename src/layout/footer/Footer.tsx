@@ -113,7 +113,7 @@ const Footer = () => {
                       <Link href="/contact">+13238403556</Link>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">info@educatingyoungminds.org</Link>
+                      <Link href="/contact">info@purposeify.com</Link>
                     </li>
                   </ul>
                 </div>
@@ -138,9 +138,8 @@ const Footer = () => {
                       fontSize: "16px",
                     }}
                   >
-                    <li className="mb-2">Mon - Fri: 8am - 8pm</li>
-                    <li className="mb-2">Saturday: 9am - 7pm</li>
-                    <li className="mb-2">Sunday: 9am - 8pm</li>
+                    <li className="mb-2">Mon - Fri: 3pm - 9pm</li>
+                    <li className="mb-2">Saturday:  3pm - 9pm</li>
                   </ul>
                 </div>
 

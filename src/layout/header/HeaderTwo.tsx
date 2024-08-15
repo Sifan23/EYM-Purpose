@@ -52,7 +52,7 @@ const HeaderTwo = () => {
               </div>
               <div className="col-xxl-3 col-xl-3 col-lg-4 col-md-2 col-sm-4 col-6">
                 <div className="header__right d-flex justify-content-end align-items-center">
-                  <div
+                  {/* <div
                     className="header__btn header__btn-2 d-none d-sm-block"
                     style={{
                       backgroundColor: "#FFA500",
@@ -70,7 +70,7 @@ const HeaderTwo = () => {
                     >
                       Sign Up
                     </Link>
-                  </div>
+                  </div> */}
                   <div className="sidebar__menu d-xl-none">
                     <div
                       onClick={toggleSideMenu}
