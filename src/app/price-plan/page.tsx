@@ -26,9 +26,9 @@ const PricingPage: React.FC = () => {
             </div>
 
             <div className="mt-12 space-y-12 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-x-8">
-              <div className="relative p-8 border border-[#441c00] shadow-sm flex flex-col items-center text-center">
+              <div className="relative p-8 border border-[#441c00] shadow-sm flex flex-col items-center text-center h-[500px]">
                 <div className="flex-1">
-                  <h3 className="text-xl text=[#441c00] font-semibold">Free</h3>
+                  <h3 className="text-xl text=[#441c00] font-semibold" style={{paddingTop: '3rem'}}>Free</h3>
                   <p className="mt-4 flex items-baseline justify-center">
                     <span className="text-5xl font-extrabold tracking-tight" style={{color: '#441c00'}}>
                       $0
@@ -36,9 +36,9 @@ const PricingPage: React.FC = () => {
                     <span className="ml-1 text-xl font-semibold" style={{color: '#441c00'}}>/month</span>
                   </p>
                   <p className="mt-6" style={{color: '#441c00'}}>Free Plan</p>
-                  <button className="bg-[#374558] text-[#E7BFAA]  mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium"style={{width: '130%'}}>
+                  {/* <button className="bg-[#374558] text-[#E7BFAA]  mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium"style={{width: '130%'}}>
                     Select
-                  </button>
+                  </button> */}
                   <ul role="list" className="mt-6 space-y-6">
                     <li className="flex items-center justify-center w-full max-w-xs" style={{marginLeft: '-1.8rem'}} >
                       <svg
@@ -99,9 +99,9 @@ const PricingPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="relative p-8 border border-[#441c00]  shadow-sm flex flex-col items-center text-center">
+              <div className="relative p-8 border border-[#441c00]  shadow-sm flex flex-col items-center text-center h-[500px]">
                 <div className="flex-1">
-                  <h3 className="text-xl text=[#441c00] font-semibold">Paid</h3>
+                  <h3 className="text-xl text=[#441c00] font-semibold" style={{paddingTop: '3rem'}}>Paid</h3>
                   {/* <p className="absolute top-0 py-1.5 px-4 bg-emerald-500 text-white rounded-full text-xs font-semibold uppercase tracking-wide transform -translate-y-1/2">
         Most popular
       </p> */}
@@ -112,9 +112,9 @@ const PricingPage: React.FC = () => {
                     <span className="ml-1 text-xl font-semibold">/month</span>
                   </p>
                   <p className="mt-6" style={{color: '#441c00'}}>Every Month</p>
-                  <button className="bg-[#374558] text-[#E7BFAA]  mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium" style={{width: '130%'}}>
+                  {/* <button className="bg-[#374558] text-[#E7BFAA]  mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium" style={{width: '130%'}}>
                     Select
-                  </button>
+                  </button> */}
                   <ul role="list" className="mt-6 space-y-6">
                     <li className="flex justify-center items-center" style={{marginLeft: '-1rem'}}>
                       <svg

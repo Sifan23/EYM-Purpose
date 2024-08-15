@@ -14,12 +14,12 @@ const SignUpMain = () => {
   return (
     <section className="signup__area po-rel-z1 pt-100 pb-145">
       <div className="sign__shape">
-        <Image
+        {/* <Image
           className="man-1"
           src={img1}
           style={{ width: "auto", height: "auto" }}
           alt="image not found"
-        />
+        /> */}
         <Image
           className="man-2 man-22"
           src={img2}
@@ -61,10 +61,10 @@ const SignUpMain = () => {
         <div className="row">
           <div className="col-xxl-8 offset-xxl-2 col-xl-8 offset-xl-2">
             <div className="section__title-wrapper text-center mb-55">
-              <h2 className="section__title">
-                Create a free <br /> Account
+              <h2 className="section__title" style={{fontFamily: "Cormorant Garamond Light", }}>
+                Create  Account
               </h2>
-              <p>{`I'm`} a subhead that goes with a story.</p>
+              {/* <p>{`I'm`} a subhead that goes with a story.</p> */}
             </div>
           </div>
         </div>
