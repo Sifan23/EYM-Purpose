@@ -19,7 +19,7 @@ interface MenuItem {
 const menu_data: MenuItem[] = [
   {
     id: 1,
-    title: "Home",
+    title: "HOME",
     link: "/",
   },
   {
