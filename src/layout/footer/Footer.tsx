@@ -1,10 +1,31 @@
+"use client";
 import Link from "next/link";
-import React from "react";
+import React,{useState} from "react";
 import FooterLogo from "../../../public/assets/img/logo/eymhubscopy.png";
 import Image from "next/image";
 import CopyrightArea from "./copyright-area";
+import { useForm, ValidationError } from '@formspree/react';
+import { CircularProgress } from '@mui/material';
 
 const Footer = () => {
+  const [state, handleSubmit] = useForm("mblrklbn");
+  const [loading, setLoading] = useState(false);
+
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setLoading(true);  
+
+    
+    await handleSubmit(e);  
+
+    setLoading(false);  
+
+    
+    if (state.succeeded) {
+      e.currentTarget.reset();  
+    }
+  };
+
   return (
     <>
       <footer>
@@ -136,7 +157,7 @@ const Footer = () => {
                         LEAVE YOUR MESSAGE HERE
                       </p>
                     </div>
-                    <form>
+                    <form onSubmit={handleFormSubmit}>
                       <div className="flex flex-wrap -mx-2 mb-4">
                         <div className="w-full md:w-1/2 px-2 mb-4 md:mb-0">
                           <p
@@ -149,7 +170,11 @@ const Footer = () => {
                             First name *
                           </p>
                           <input
+                           id="firstName"
                             type="text"
+
+                            name="first-name"
+                            required
                             className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
                           />
                         </div>
@@ -164,7 +189,10 @@ const Footer = () => {
                             Last name *
                           </p>
                           <input
+                          id="lastName"
                             type="text"
+                            name="last-name"
+                              required
                             className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
                           />
                         </div>
@@ -180,9 +208,17 @@ const Footer = () => {
                           Email *
                         </p>
                         <input
+                          id="email"
                           type="email"
+                          name="email"
+                          required
                           className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none"
                         />
+                        <ValidationError 
+                            prefix="Email" 
+                            field="email"
+                            errors={state.errors}
+                          />
                       </div>
                       <div className="mb-4">
                         <p
@@ -194,10 +230,20 @@ const Footer = () => {
                         >
                           Enter your message here
                         </p>
-                        <textarea className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none h-32" />
+                        <textarea
+                        id="message"
+                        name="message"
+                        required
+                         className="w-full p-2 bg-transparent border-b border-[#EEC09F] text-[#EEC09F] focus:outline-none h-32" />
+                         <ValidationError 
+                            prefix="Message" 
+                            field="message"
+                            errors={state.errors}
+                          />
                       </div>
                       <button
                         type="submit"
+                        disabled={loading || state.submitting}
                         className="py-2 px-4 relative overflow-hidden"
                         style={{
                           width: "50%",
@@ -214,7 +260,13 @@ const Footer = () => {
                           }}
                           className="flex items-center justify-center"
                         >
-                          Submit
+                          {loading ? (
+          <CircularProgress size={24} style={{ color: "#EEC09F" }} />
+        ) : (
+          <span style={{ fontFamily: "Avenir Light", color: "#EEC09F" }}>
+            Submit
+          </span>
+        )}
                         </span>
                       </button>
                     </form>
@@ -223,7 +275,7 @@ const Footer = () => {
               </div>
 
               {/* Subscription Area */}
-              <div className="pt-10 mt-10 ">
+              {/* <div className="pt-10 mt-10 ">
                 <h3
                   style={{
                     fontFamily: "Avenir Light",
@@ -292,7 +344,7 @@ const Footer = () => {
                     </button>
                   </div>
                 </form>
-              </div>
+              </div> */}
             </div>
           </div>
           <CopyrightArea />
