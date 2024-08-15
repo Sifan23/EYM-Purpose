@@ -17,7 +17,7 @@ const WhatWeOffer = () => {
       <Container maxWidth={false} sx={{ padding: 0 }}>
         <Typography
           style={{
-            marginTop: "1rem",
+            // marginTop: "0.5rem",
             marginBottom: "3rem",
             textAlign: "left", 
             fontSize: "90px",

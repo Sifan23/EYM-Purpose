@@ -83,7 +83,7 @@ const HeroSectionTwo = () => {
                     }}
                   >
                     Guiding you to your ideal Career and Education Path through
-                    Personal Assessments, 12 Hubs, Tutorials and Resources
+                    3 Tier Assessments, 12 Hubs, Tutorials and Resources
                   </p>
                 </div>
                 {/* <p>2 passes (with access to all classes) for $240</p> */}

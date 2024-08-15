@@ -2,6 +2,7 @@ import React from "react";
 import "tailwindcss/tailwind.css";
 import { Box } from "@mui/material";
 import Link from "next/link";
+import ImageSlider from "./ImageSlider";
 
 const CareerHubs = () => {
   return (
@@ -9,11 +10,9 @@ const CareerHubs = () => {
       <div className="w-full max-w-full grid grid-cols-3 gap-6 p-8">
         {/* Image Column */}
         <div className="col-span-1 pr-20 border-r border-[#E7BFAA] flex items-center">
-          <img
-            src="/assets/img/landing/London Abstract.png"
-            alt="Career Hubs"
-            className="w-full h-auto object-cover rounded-lg"
-          />
+        <div className="w-full h-full">
+          <ImageSlider/>
+          </div>
         </div>
 
         {/* Content Column */}
