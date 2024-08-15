@@ -370,7 +370,7 @@ const RegisterForm: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex items-center justify-between">
+        {/* <div className="flex items-center justify-between">
           <div className="flex items-center">
             <input
               id="m-agree"
@@ -382,17 +382,17 @@ const RegisterForm: React.FC = () => {
               I agree to the <Link href="#" className="text-indigo-600">Terms & Conditions</Link>
             </label>
           </div>
-        </div>
+        </div> */}
 
         <div>
-          <button type="submit" className="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-gray-400">
+          <button type="submit" className="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-[#59637E] hover:bg-indigo-700 disabled:bg-gray-400">
             {loading ? <i className="fas fa-circle-notch fa-spin fa-2x"></i> : "Sign Up"}
           </button>
         </div>
 
         <div className="mt-6 text-center">
           <p>
-            Already in FFN? <Link href="/sign-in" className="font-medium text-indigo-600 hover:text-indigo-500">Sign In</Link>
+            Already in FFN? <Link href="/sign-in" className="font-medium text-[#59637E] hover:text-[#59637E]">Sign In</Link>
           </p>
         </div>
       </form>
