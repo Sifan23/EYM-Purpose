@@ -4,6 +4,7 @@ import { blogDetailElevenData, BlogSection } from "./blogDetailElevenData";
 const BlogDetailElevenMain: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#E7BFAA] pt-150 pb-50 pr-200 pl-200">
+      <div className="bg-white">
       <div className="border border-gray-300 p-12  rounded-lg shadow-lg">
       {blogDetailElevenData.map((section: BlogSection, index: number) => (
         <div key={index} className="mb-6">
@@ -24,6 +25,7 @@ const BlogDetailElevenMain: React.FC = () => {
           )}
         </div>
       ))}
+    </div>
     </div>
     </div>
   );
