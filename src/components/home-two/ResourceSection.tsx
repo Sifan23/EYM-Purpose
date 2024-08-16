@@ -126,7 +126,7 @@ const ResourceSection = () => {
                   textTransform: "capitalize",
                 }}
               >
-                04 EMOTIONAL SUPPORT
+               <span style={{ marginRight: "20px" }}>04</span>  SUPPORT
               </span>
             </Box>
           </div>
