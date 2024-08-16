@@ -392,7 +392,7 @@ const RegisterForm: React.FC = () => {
 
         <div className="mt-6 text-center">
           <p>
-            Already in FFN? <Link href="/sign-in" className="font-medium text-[#59637E] hover:text-[#59637E]">Sign In</Link>
+            Already in FFN? <Link href="https://purpose-frontend-0bqu.onrender.com/login" className="font-medium text-[#59637E] hover:text-[#59637E]">Sign In</Link>
           </p>
         </div>
       </form>
