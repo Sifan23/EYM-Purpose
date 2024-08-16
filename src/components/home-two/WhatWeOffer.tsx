@@ -13,14 +13,14 @@ import PsychologyIcon from "@mui/icons-material/Psychology";
 
 const WhatWeOffer = () => {
   return (
-    <Box className="bg-[#E7BFAA] min-h-screen py-8">
+    <Box className="bg-[#E7BFAA] min-h-screen py-4">
       <Container maxWidth={false} sx={{ padding: 0 }}>
         <Typography
           style={{
-            // marginTop: "0.5rem",
-            marginBottom: "3rem",
-            textAlign: "left", 
-            fontSize: "90px",
+            marginTop: "-0.5rem",
+            marginBottom: "rem",
+            textAlign: "left",
+            fontSize: "50px",
             fontFamily: "Cormorant Garamond Light",
           }}
           variant="h2"
@@ -31,9 +31,9 @@ const WhatWeOffer = () => {
         <Box
           sx={{
             width: "100%",
-            height: "1px", 
-            backgroundColor: "#59637E", 
-            marginBottom: "2rem", 
+            height: "1px",
+            backgroundColor: "#59637E",
+            marginBottom: "2rem",
           }}
         />
         <Grid
@@ -104,17 +104,18 @@ const WhatWeOffer = () => {
                 <Box
                   className="flex flex-row items-center p-4"
                   sx={{
-                    height: "150px", 
-                    borderBottom: "1px solid #59637E", 
-                    justifyContent: "flex-start", 
-                    textAlign: "left", 
+                    height: "150px",
+                    borderBottom: "1px solid #59637E",
+                    justifyContent: "flex-start",
+                    textAlign: "left",
                   }}
                 >
                   <Typography
                     className="text-lg text-[#59637E]"
                     style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
                   >
-                    <span style={{ marginRight: "20px" }}>01</span> PERSONALITY (MBTI)
+                    <span style={{ marginRight: "20px" }}>01</span> PERSONALITY
+                    (MBTI)
                   </Typography>
                 </Box>
               </Grid>
@@ -124,8 +125,8 @@ const WhatWeOffer = () => {
                   sx={{
                     height: "150px",
                     borderBottom: "1px solid #59637E",
-                    justifyContent: "flex-start", 
-                    textAlign: "left", 
+                    justifyContent: "flex-start",
+                    textAlign: "left",
                   }}
                 >
                   <Typography
@@ -141,8 +142,8 @@ const WhatWeOffer = () => {
                   className="flex flex-row items-center p-4"
                   sx={{
                     height: "150px",
-                    justifyContent: "flex-start", 
-                    textAlign: "left", 
+                    justifyContent: "flex-start",
+                    textAlign: "left",
                   }}
                 >
                   <Typography
@@ -160,9 +161,9 @@ const WhatWeOffer = () => {
             {/* Additional content can be added here */}
             <div className="flex justify-center items-center p-4">
               <img
-                className="w-100 h-50 object-cover rounded-tl-full rounded-tr-full rounded-bl-none rounded-br-none"
+                className="w-100 h-50 object-cover rounded-tl-full rounded-tr-full rounded-bl-full rounded-br-full"
                 src="/assets/img/landing/career.jpg"
-                alt={"offer"}
+                alt="offer"
               />
             </div>
           </Grid>

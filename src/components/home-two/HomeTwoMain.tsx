@@ -42,7 +42,7 @@ const HomeTwoMain = () => {
         .sticky-sections {
           position: relative;
           z-index: 10;
-          height: 400vh; /* This height allows for three sections to stack */
+          height: 500vh; /* This height allows for three sections to stack */
         }
 
         .what__card {
@@ -56,7 +56,7 @@ const HomeTwoMain = () => {
           width: 100vw;
           height: 100vh;
           position: sticky;
-          top: 18vh;;
+          top: 10vh;;
         }
 
         .card > * {

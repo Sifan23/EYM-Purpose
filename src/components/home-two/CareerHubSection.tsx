@@ -103,7 +103,7 @@ const CareerHubs = () => {
 
         {/* Card List Column */}
         <div className="col-span-1 pl-4">
-          <div className="space-y-4">
+          <div className="space-y-1">
             <Box
               className="flex flex-row items-center p-4"
               sx={{
