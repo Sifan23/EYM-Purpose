@@ -151,7 +151,7 @@ const HeroSectionTwo = () => {
               </div>
             </div> */}
             <div className="col-xxl-2 col-xl-2 col-lg-2 col-md-2">
-              <Link href="/sign-up" legacyBehavior>
+              <Link href="/price-plan" legacyBehavior>
                 <a
                   className="
         bg-[#CC5400] text-white font-bold py-4 px-8 rounded-full text-xl inline-block text-center
