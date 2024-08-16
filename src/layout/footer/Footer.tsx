@@ -113,16 +113,16 @@ const Footer = () => {
                     }}
                   >
                     <li className="mb-2">
-                      <Link href="/about">1807 Crenshaw Blvd, Los Angeles</Link>
+                      <p style={{color: "#EEC09F"}}>1807 Crenshaw Blvd, Los Angeles</p>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">CA 90019, United States</Link>
+                      <p style={{color: "#EEC09F"}}>CA 90019, United States</p>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">+13238403556</Link>
+                      <p style={{color: "#EEC09F"}}>+13238403556</p>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">info@purposeify.com</Link>
+                      <p style={{color: "#EEC09F"}}>info@purposeify.com</p>
                     </li>
                   </ul>
                 </div>
