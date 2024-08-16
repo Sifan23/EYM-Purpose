@@ -5,11 +5,11 @@ const PricingPage: React.FC = () => {
   return (
     <Wrapper>
       <main>
-        <div className="bg-[#E7BFAA] py-12">
+        <div className="bg-[#E7BFAA] pt-150 pb-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-center sm:text-5xl">
+            {/* <h2 className="text-3xl font-bold text-center sm:text-5xl">
               Pricing
-            </h2>
+            </h2> */}
             <div className="flex flex-col items-center justify-center h-[calc(100vh-XXpx)]">
               <h3
                 className="text-center"
