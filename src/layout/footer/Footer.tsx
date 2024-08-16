@@ -57,13 +57,13 @@ const Footer = () => {
                       <Link href="/">Home</Link>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">OUR SERVICES</Link>
+                      <Link href="/">OUR SERVICES</Link>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">PRICING</Link>
+                      <Link href="/price-plan">PRICING</Link>
                     </li>
                     <li className="mb-2">
-                      <Link href="/contact">ABOUT US</Link>
+                      <Link href="/about-us">ABOUT US</Link>
                     </li>
                     {/* <li className="mb-2">
                       <Link href="/contact">Privacy Policy</Link>
