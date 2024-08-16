@@ -28,8 +28,8 @@ const menu_data: MenuItem[] = [
     hasDropdown: true,
     submenus: [
       { id: 6, title: "3 Tier Assessment", link: "#what-we-offer" },
-      { id: 6, title: "Career Hubs", link: "#career-hubs" },
-      { id: 7, title: "Tutorial", link: "#tutorial" },
+      { id: 6, title: "12 Hubs", link: "#career-hubs" },
+      { id: 7, title: "EYM Tutorial", link: "#tutorial" },
       { id: 8, title: "Resource", link: "#resource" },
     ],
   },
