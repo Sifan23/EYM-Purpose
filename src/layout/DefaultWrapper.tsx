@@ -58,6 +58,32 @@ const Wrapper: React.FC<WrapperProps> = ({ children }) => {
             return <HeaderTwo />;
           case '/about-us':
               return <HeaderTwo />;
+          case '/test':
+              return <HeaderTwo />;
+          case '/blog-detail-one':
+              return <HeaderTwo />;
+          case '/blog-detail-two':
+                return <HeaderTwo />;
+          case '/blog-detail-three':
+                return <HeaderTwo />;
+          case '/blog-detail-four':
+                return <HeaderTwo />;
+          case '/blog-detail-five':
+                return <HeaderTwo />;
+          case '/blog-detail-six':
+                return <HeaderTwo />;
+          case '/blog-detail-seven':
+                return <HeaderTwo />;
+          case '/blog-detail-eight':
+                return <HeaderTwo />;
+          case '/blog-detail-nine':
+                return <HeaderTwo />;
+          case '/blog-detail-ten':
+                return <HeaderTwo />;
+          case '/blog-detail-eleven':
+                return <HeaderTwo />;
+          case '/blog-detail-twelve':
+                return <HeaderTwo />;
           default:
             return <HeaderFive />;
         }
