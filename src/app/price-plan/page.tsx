@@ -177,7 +177,7 @@ const PricingPage: React.FC = () => {
                     style={{ color: "#441c00" }}
                   >
                     <span className="text-5xl font-extrabold tracking-tight">
-                      $10
+                      $19.9
                     </span>
                     <span className="ml-1 text-xl font-semibold">/month</span>
                   </p>
