@@ -4,6 +4,7 @@ import Link from "next/link";
 import axios from 'axios';
 import Snackbar from "@/components/snackbar/Snackbar";
 import SubscriptionDialog from "@/components/modal/SubscriptionDialogProps";
+import { useSearchParams } from "next/navigation";
 
 interface FormData {
   username: string;
@@ -22,6 +23,8 @@ interface Errors {
 }
 
 const RegisterForm: React.FC = () => {
+  const searchParams = useSearchParams();
+  const planId = searchParams.get("planId");
   const [formData, setFormData] = useState<FormData>({
     username: "",
     firstname: "",
@@ -71,9 +74,39 @@ const RegisterForm: React.FC = () => {
     }
 
     if (!formData.school_code) {
-      setShowSubscriptionDialog(true);
-      return;
-    }
+      const postData = {
+        username: formData.username,
+        email: formData.email,
+        password: formData.password,
+        first_name: formData.firstname,
+        last_name: formData.lastname,
+        phone_number: formData.phone_number,
+        grade: parseInt(formData.grade),
+        plan_id:planId
+      };
+      setLoading(true)
+      axios.post('https://ffn-backend.onrender.com/api/register-without-school/', postData)
+      .then(response => {
+        console.log('Response:', response.data);
+        setSnackbar({ message: "Registration successful", type: "success" });
+        setFormData({
+          username: "",
+          firstname: "",
+          lastname: "",
+          email: "",
+          grade: "",
+          school_code: "",
+          phone_number: "",
+          password: "",
+          passwordConfirmation: "",
+        });
+        setErrors({});
+        setLoading(false)
+  
+        // redirect to the url
+        window.location.href = response.data.url;
+      })
+    } else {
 
     const postData = {
       username: formData.username,
@@ -110,6 +143,7 @@ const RegisterForm: React.FC = () => {
         setSnackbar({ message: "Registration failed", type: "error" });
       })
       .finally(() => setLoading(false));
+    }
   };
 
   const handleSubscriptionSelect = (plan: string) => {
@@ -124,7 +158,7 @@ const RegisterForm: React.FC = () => {
       last_name: formData.lastname,
       phone_number: formData.phone_number,
       grade: parseInt(formData.grade),
-      plan_id:plan
+      plan_id:planId
     };
     setLoading(true)
     axios.post('https://ffn-backend.onrender.com/api/register-without-school/', postData)
