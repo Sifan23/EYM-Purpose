@@ -17,7 +17,7 @@ const BlogDetailFourMain: React.FC = () => {
             <ul className="list-disc ml-8">
               {section.listItems.map((item, liIndex) => (
                 <li key={liIndex} className="mb-2">
-                  {item}
+                  &#8226; {item}
                 </li>
               ))}
             </ul>

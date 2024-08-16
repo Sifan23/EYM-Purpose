@@ -24,7 +24,7 @@ const BlogDetailOneMain: React.FC = () => {
             return (
               <ul key={index} className="list-disc list-inside mb-4">
                 {section.items?.map((item, i) => (
-                  <li key={i}>{item}</li>
+                  <li key={i}>&#8226; {item}</li>
                 ))}
               </ul>
             );
