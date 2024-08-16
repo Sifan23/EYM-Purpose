@@ -6,10 +6,12 @@ import Image from "next/image";
 import CopyrightArea from "./copyright-area";
 import { useForm, ValidationError } from '@formspree/react';
 import { CircularProgress } from '@mui/material';
+import Snackbar from "@/components/snackbar/Snackbar";
 
 const Footer = () => {
   const [state, handleSubmit] = useForm("mblrklbn");
   const [loading, setLoading] = useState(false);
+  const [snackbar, setSnackbar] = useState<{ message: string; type: "success" | "error" } | null>(null);
 
   const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -19,15 +21,22 @@ const Footer = () => {
     await handleSubmit(e);  
 
     setLoading(false);  
-
+    setSnackbar({ message: "Successfully Submitted", type: "success" }); 
     
     if (state.succeeded) {
-      e.currentTarget.reset();  
+      e.currentTarget.reset(); 
     }
   };
 
   return (
     <>
+    {snackbar && (
+        <Snackbar
+          message={snackbar.message}
+          type={snackbar.type}
+          onClose={() => setSnackbar(null)}
+        />
+      )}
       <footer>
         <div className="bg-[#59637E]">
           <div className="pt-[190px] pb-10">
