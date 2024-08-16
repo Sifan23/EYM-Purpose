@@ -92,7 +92,7 @@ const TestMain: React.FC = () => {
         {blogData.map((blog) => (
           <div
             key={blog.slug}
-            className="bg-[#E7BFAA] shadow-md rounded-lg overflow-hidden flex flex-col justify-between h-full border border-[#441c00]"
+            className="bg-white shadow-md rounded-lg overflow-hidden flex flex-col justify-between h-full border border-[#441c00]"
           >
             <div className="p-6">
               <h2 className="text-xl font-semibold mb-4 text-[#441c00]" style={{fontFamily: "Cormorant Garamond Light"}}>{blog.title}</h2>

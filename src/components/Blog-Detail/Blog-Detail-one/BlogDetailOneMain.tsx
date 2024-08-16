@@ -4,6 +4,7 @@ import blogDetailOne from "./blogDetailOne";
 const BlogDetailOneMain: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#E7BFAA] pt-150 pb-50 pr-200 pl-200">
+      <div className="bg-white">
         <div className="border border-gray-300 p-12  rounded-lg shadow-lg">
       <h1 className="text-3xl font-bold mb-6">{blogDetailOne.title}</h1>
       {blogDetailOne.sections.map((section, index) => {
@@ -38,6 +39,7 @@ const BlogDetailOneMain: React.FC = () => {
             return null;
         }
       })}
+      </div>
       </div>
     </div>
   );
