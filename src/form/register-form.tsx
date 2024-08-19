@@ -121,6 +121,7 @@ const RegisterForm: React.FC = () => {
       last_name: formData.lastname,
       phone_number: formData.phone_number,
       grade: parseInt(formData.grade),
+      plan_id:planId
     };
 
     setLoading(true);
