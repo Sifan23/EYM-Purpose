@@ -210,7 +210,7 @@ const RegisterForm: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div>
         <label htmlFor="userType" className="block text-sm font-medium text-gray-700">
-              User Type (optional)
+              User Type 
             </label>
             <div className="mt-1 relative rounded-md shadow-sm">
             <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
