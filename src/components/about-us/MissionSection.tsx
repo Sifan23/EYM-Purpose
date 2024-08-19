@@ -25,11 +25,11 @@ const MissionSection = () => {
                 color: "#7C859E",
                
               }}>
-              At Feature Focus Network, our mission is to empower high school
+              Our mission is to empower high school
               students to achieve their full potential through personalized
               education and collaborative career guidance. We are committed to
               providing comprehensive tools and resources, including personal
-              assessments, detailed career hubs, and expert tutorials, to help
+              assessments, detailed career hubs, and expert tutors, to help
               you make informed decisions about your future. By fostering a
               supportive and collaborative learning environment, we aim to
               inspire and guide you on your journey to success in education and

@@ -28,7 +28,7 @@ const ResourceSection = () => {
             >
               RESOURCE
             </h3>
-            <Link href="/sign-up" passHref>
+            <Link href="/price-plan" passHref>
             <button
               style={{
                 fontSize: "30px",

@@ -27,7 +27,7 @@ const CareerHubs = () => {
             >
               12 Hubs with Curriculum
             </h3>
-            <Link href="/sign-up" passHref>
+            <Link href="/price-plan" passHref>
               <button
                 style={{
                   fontSize: "30px",
@@ -136,7 +136,7 @@ const CareerHubs = () => {
                 style={{ fontFamily: "Avenir Light", fontSize: "26px" }}
               >
                 <span style={{ marginRight: "20px" }}>02</span> COMPLETE
-                QUESTIONER
+                QUESTIONNAIRE
               </span>
             </Box>
             <Box

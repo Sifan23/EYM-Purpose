@@ -71,7 +71,7 @@ const WhatWeOffer = () => {
               }}
               variant="text"
               className=" mb-6 hover:underline"
-              href="/sign-up"
+              href="/price-plan"
             >
               Get Started ↘
             </Button>
