@@ -42,8 +42,9 @@ const CareerHubs = () => {
               style={{ fontFamily: "Avenir Light", fontSize: "20px" }}
               className="text-[#E7BFAA] mt-30"
             >
-              Explore over 250 listings to discover your future path. Each hub
-              offers insights into fields such as:
+              Explore 12 specialized hubs, each containing over 250 listings, to
+              discover your future path. These hubs provide insights into fields
+              such as:
             </p>
 
             <ul
@@ -159,7 +160,9 @@ const CareerHubs = () => {
                   03
                 </span>
                 COMPLETE INTERNSHIP / <br />
-                <span style={{marginLeft: '2.2rem'}}>VOLUNTEER SERVICE HOURS</span>
+                <span style={{ marginLeft: "2.2rem" }}>
+                  VOLUNTEER SERVICE HOURS
+                </span>
               </span>
             </Box>
             <Box
