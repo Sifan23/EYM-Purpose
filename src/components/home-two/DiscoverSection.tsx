@@ -36,7 +36,7 @@ const DiscoverSection: React.FC = () => {
           personalized assessments, career exploration, and essential resources
           for real, remarkable progress.
         </h3> */}
-        <a href="/sign-up" 
+        <a href="/price-plan" 
         // className="text-black hover:underline"
         style={{
           fontFamily: "Cormorant Garamond Light",
