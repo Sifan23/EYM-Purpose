@@ -7,6 +7,7 @@ import SubscriptionDialog from "@/components/modal/SubscriptionDialogProps";
 import { useSearchParams } from "next/navigation";
 
 interface FormData {
+  userType: string;
   username: string;
   firstname: string;
   lastname: string;
@@ -26,6 +27,7 @@ const RegisterForm: React.FC = () => {
   const searchParams = useSearchParams();
   const planId = searchParams.get("planId");
   const [formData, setFormData] = useState<FormData>({
+    userType: "",
     username: "",
     firstname: "",
     lastname: "",
@@ -75,6 +77,7 @@ const RegisterForm: React.FC = () => {
 
     if (!formData.school_code) {
       const postData = {
+        // userType: formData.userType,
         username: formData.username,
         email: formData.email,
         password: formData.password,
@@ -90,6 +93,7 @@ const RegisterForm: React.FC = () => {
         console.log('Response:', response.data);
         setSnackbar({ message: "Registration successful", type: "success" });
         setFormData({
+          userType: "",
           username: "",
           firstname: "",
           lastname: "",
@@ -125,6 +129,7 @@ const RegisterForm: React.FC = () => {
         console.log('Response:', response.data);
         setSnackbar({ message: "Registration successful", type: "success" });
         setFormData({
+          userType: "",
           username: "",
           firstname: "",
           lastname: "",
@@ -151,6 +156,7 @@ const RegisterForm: React.FC = () => {
     setShowSubscriptionDialog(false);
     // Handle subscription plan selection logic here
     const postData = {
+      userType: formData.userType,
       username: formData.username,
       email: formData.email,
       password: formData.password,
@@ -166,6 +172,7 @@ const RegisterForm: React.FC = () => {
       console.log('Response:', response.data);
       setSnackbar({ message: "Registration successful", type: "success" });
       setFormData({
+        userType: "",
         username: "",
         firstname: "",
         lastname: "",
@@ -201,6 +208,27 @@ const RegisterForm: React.FC = () => {
       )}
       <form onSubmit={handleSubmit} className="space-y-6 bg-white p-6 rounded-md shadow-md">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+        <label htmlFor="userType" className="block text-sm font-medium text-gray-700">
+              User Type (optional)
+            </label>
+            <div className="mt-1 relative rounded-md shadow-sm">
+            <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                <i className="fal fa-user text-gray-400"></i>
+              </div>
+              <select
+                id="userType"
+                name="userType"
+                onChange={handleChange}
+                value={formData.userType}
+                className="block w-full pl-11 pr-4 py-2 border border-gray-300 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              >
+                <option value="" label="Select user type" />
+                <option value="Parent and Student" label="Parent and Student" />
+                <option value="Young Adults" label="Young Adults" />
+              </select>
+            </div>
+         </div>
           <div>
             <label htmlFor="username" className="block text-sm font-medium text-gray-700">
               Username
